@@ -1,0 +1,9 @@
+{
+  "layouts": [
+    { "id": "grid_2", "name": "两格", "rows": 1, "cols": 2 },
+    { "id": "grid_3", "name": "三格", "rows": 1, "cols": 3 },
+    { "id": "grid_4", "name": "四宫格", "rows": 2, "cols": 2 },
+    { "id": "grid_6", "name": "六宫格", "rows": 2, "cols": 3 },
+    { "id": "grid_9", "name": "九宫格", "rows": 3, "cols": 3 }
+  ]
+}

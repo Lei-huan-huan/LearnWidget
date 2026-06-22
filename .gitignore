@@ -1,0 +1,70 @@
+# ===== Android Studio =====
+.idea/
+*.iml
+
+# ===== Gradle =====
+.gradle/
+build/
+**/build/
+
+# ===== Kotlin =====
+.kotlin/
+
+# ===== Local SDK path =====
+local.properties
+
+# ===== Log Files =====
+*.log
+
+# ===== OS Files =====
+.DS_Store
+Thumbs.db
+
+# ===== APK / AAB =====
+*.apk
+*.aab
+*.ap_
+
+# ===== Signing Files (重要，不上传密钥) =====
+*.jks
+*.keystore
+*.pem
+
+# ===== Temporary Files =====
+captures/
+.externalNativeBuild/
+.cxx/
+
+# ===== IntelliJ =====
+out/
+
+# ===== VSCode =====
+.vscode/
+
+# ===== Cursor =====
+.cursor/
+
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# ===== Appium =====
+appium/node_modules/
+appium/.pytest_cache/
+
+# ===== Mac =====
+.AppleDouble
+.LSOverride
+
+# ===== Sensitive Config =====
+*.env
+.env
+.env.*
+
+# ===== Firebase =====
+google-services.json

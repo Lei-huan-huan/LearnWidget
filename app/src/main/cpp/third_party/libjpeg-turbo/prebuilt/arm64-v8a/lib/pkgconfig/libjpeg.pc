@@ -1,0 +1,10 @@
+prefix=/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/src/main/cpp/third_party/libjpeg-turbo/prebuilt/arm64-v8a
+exec_prefix=/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/src/main/cpp/third_party/libjpeg-turbo/prebuilt/arm64-v8a
+libdir=/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/src/main/cpp/third_party/libjpeg-turbo/prebuilt/arm64-v8a/lib
+includedir=/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/src/main/cpp/third_party/libjpeg-turbo/prebuilt/arm64-v8a/include
+
+Name: libjpeg
+Description: A SIMD-accelerated JPEG codec that provides the libjpeg API
+Version: 3.0.4
+Libs: -L${libdir} -ljpeg
+Cflags: -I${includedir}

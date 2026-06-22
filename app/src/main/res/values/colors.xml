@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand — 方案 A 专业工具风 -->
+    <color name="brand_primary">#2563EB</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="brand_primary_container">#DBEAFE</color>
+    <color name="brand_on_primary_container">#1E3A8A</color>
+
+    <color name="brand_secondary">#0F172A</color>
+    <color name="brand_on_secondary">#FFFFFF</color>
+
+    <color name="brand_success">#10B981</color>
+    <color name="brand_warning">#F59E0B</color>
+    <color name="brand_error">#EF4444</color>
+
+    <color name="surface_default">#FFFFFF</color>
+    <color name="surface_variant">#F1F5F9</color>
+    <color name="surface_elevated">#FFFFFF</color>
+    <color name="outline_default">#E2E8F0</color>
+
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_disabled">#94A3B8</color>
+
+    <!-- Legacy aliases for generated resources -->
+    <color name="purple_200">#DBEAFE</color>
+    <color name="purple_500">#2563EB</color>
+    <color name="purple_700">#1D4ED8</color>
+    <color name="teal_200">#10B981</color>
+    <color name="teal_700">#059669</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="camera_background">#000000</color>
+
+    <!-- Magic filter chip accents -->
+    <color name="filter_chip_grey">#BDBDBD</color>
+    <color name="filter_chip_brown_light">#FFBB33</color>
+    <color name="filter_chip_brown">#FF8800</color>
+    <color name="filter_chip_brown_dark">#993300</color>
+    <color name="filter_chip_blue">#33B5E5</color>
+    <color name="filter_chip_blue_dark">#0099CC</color>
+    <color name="filter_chip_blue_darker">#006699</color>
+    <color name="filter_chip_pink">#FF4444</color>
+    <color name="filter_chip_green_dark">#669900</color>
+    <color name="filter_chip_red">#CC0000</color>
+    <color name="filter_chip_red_dark">#990000</color>
+</resources>

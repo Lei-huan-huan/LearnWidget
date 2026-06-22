@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">图像拼图</string>
+
+    <!-- Main dashboard -->
+    <string name="main_toolbar_title">图像处理工作台</string>
+    <string name="main_hero_eyebrow">企业级本地图像工具</string>
+    <string name="main_hero_title">高效、安全、专业的图像创作</string>
+    <string name="main_hero_subtitle">拼图、滤镜、相机能力一体化，所有处理均在设备本地完成。</string>
+    <string name="main_badge_local">本地处理</string>
+    <string name="main_badge_privacy">隐私优先</string>
+    <string name="main_section_features">核心功能</string>
+    <string name="main_section_features_hint">选择模块进入独立工作区</string>
+    <string name="main_feature_collage_title">智能拼图</string>
+    <string name="main_feature_collage_desc">多图模板 · 自由画布 · 一键导出</string>
+    <string name="main_feature_filter_title">专业滤镜</string>
+    <string name="main_feature_filter_desc">40+ GPU 滤镜 · 实时预览 · 高清导出</string>
+    <string name="main_feature_camera_title">相机拍摄</string>
+    <string name="main_feature_camera_desc">拍照录像 · 实时滤镜 · 直达拼图</string>
+    <string name="main_section_workflow">推荐工作流</string>
+    <string name="main_workflow_steps">1. 相机拍摄或在拼图页选图\n2. 拼图排版或叠加滤镜\n3. 导出保存至系统相册</string>
+    <string name="content_desc_back">返回</string>
+
+    <!-- Navigation labels（拼图 NavHost 等复用） -->
+    <string name="nav_collage">拼图</string>
+    <string name="nav_filter">滤镜</string>
+    <string name="nav_camera">相机</string>
+
+    <!-- Filter -->
+    <string name="filter_title">滤镜</string>
+    <string name="filter_pick_image">选择图片</string>
+    <string name="filter_save">保存</string>
+    <string name="filter_empty_hint">选择一张图片，点击滤镜预览效果</string>
+    <string name="filter_none">原图</string>
+    <string name="filter_amaro">Amaro</string>
+    <string name="filter_brannan">Brannan</string>
+    <string name="filter_brooklyn">Brooklyn</string>
+    <string name="filter_earlybird">EarlyBird</string>
+    <string name="filter_freud">Freud</string>
+    <string name="filter_hefe">Hefe</string>
+    <string name="filter_hudson">Hudson</string>
+    <string name="filter_inkwell">Inkwell</string>
+    <string name="filter_kevin">Kevin</string>
+    <string name="filter_lomo">Lomo</string>
+    <string name="filter_n1977">1977</string>
+    <string name="filter_nashville">Nashville</string>
+    <string name="filter_pixar">Pixar</string>
+    <string name="filter_rise">Rise</string>
+    <string name="filter_sierra">Sierra</string>
+    <string name="filter_sutro">Sutro</string>
+    <string name="filter_toaster2">Toaster2</string>
+    <string name="filter_valencia">Valencia</string>
+    <string name="filter_walden">Walden</string>
+    <string name="filter_xproii">XproII</string>
+    <string name="filter_whitecat">白猫</string>
+    <string name="filter_blackcat">黑猫</string>
+    <string name="filter_romance">浪漫</string>
+    <string name="filter_sakura">樱花</string>
+    <string name="filter_antique">复古</string>
+    <string name="filter_healthy">健康</string>
+    <string name="filter_calm">平静</string>
+    <string name="filter_cool">冰冷</string>
+    <string name="filter_emerald">祖母绿</string>
+    <string name="filter_evergreen">常青</string>
+    <string name="filter_fairytale">童话</string>
+    <string name="filter_latte">拿铁</string>
+    <string name="filter_nostalgia">怀旧</string>
+    <string name="filter_tender">温柔</string>
+    <string name="filter_warm">温暖</string>
+    <string name="filter_sweets">甜品</string>
+    <string name="filter_sunrise">日出</string>
+    <string name="filter_sunset">日落</string>
+    <string name="filter_skinwhiten">美白</string>
+    <string name="filter_crayon">蜡笔</string>
+    <string name="filter_sketch">素描</string>
+
+    <!-- Collage -->
+    <string name="collage_title">拼图</string>
+    <string name="collage_pick_images">选择图片</string>
+    <string name="collage_pick_for_cell">填入第 %1$d 格</string>
+    <string name="collage_export">导出</string>
+    <string name="collage_gap_label">间距</string>
+    <string name="collage_free_mode">自由拼图</string>
+    <string name="collage_free_mode_hint">任意排版 · 文字贴纸 · 多图画布</string>
+    <string name="collage_export_filter_prompt">保存拼图，还是先去加滤镜？</string>
+    <string name="collage_export_save">直接保存</string>
+    <string name="collage_export_with_filter">添加滤镜</string>
+    <string name="collage_editor_hint_selected">当前选中第 %1$d 格，点「填入第 %1$d 格」或双击格子选图</string>
+    <string name="collage_editor_content_desc">拼图编辑画布</string>
+
+    <!-- Camera -->
+    <string name="camera_title">相机</string>
+    <string name="camera_preview_hint">滑动选择滤镜 · 预览即所见</string>
+    <string name="camera_live_filter_hint">实时滤镜已开启 · 拍下来与屏幕一致</string>
+    <string name="camera_video_filter_hint">录像将保存当前滤镜画面（无音轨）</string>
+    <string name="camera_permission_denied">需要相机权限才能使用</string>
+    <string name="camera_audio_permission_denied">需要麦克风权限才能录像</string>
+    <string name="camera_mode_photo">拍照</string>
+    <string name="camera_mode_video">录像</string>
+    <string name="camera_flip">切换镜头</string>
+    <string name="camera_shutter">快门</string>
+    <string name="camera_recording_hint">正在录制，再次点击停止</string>
+    <string name="camera_photo_saved">照片已保存到相册</string>
+    <string name="camera_video_saved">视频已保存到相册</string>
+    <string name="camera_go_collage">去拼图</string>
+    <string name="camera_capture_failed">拍摄失败：%1$s</string>
+    <string name="camera_video_failed">录像失败，请重试</string>
+    <string name="camera_bind_failed">相机初始化失败：%1$s</string>
+
+    <!-- Sticker Editor (OpenGL ES) -->
+    <string name="sticker_editor_title">贴纸编辑</string>
+    <string name="sticker_editor_save">保存</string>
+    <string name="sticker_tool_remove_bg">去背</string>
+    <string name="sticker_tool_border">边框</string>
+    <string name="sticker_tool_add">添加</string>
+    <string name="sticker_tool_flip_h">水平翻转</string>
+    <string name="sticker_tool_flip_v">竖直翻转</string>
+    <string name="sticker_tool_rotate">旋转</string>
+    <string name="sticker_tool_crop">裁剪</string>
+    <string name="sticker_tool_filter">滤镜</string>
+    <string name="sticker_tool_delete">删除</string>
+    <string name="sticker_filter_applied">滤镜：%1$s</string>
+    <string name="sticker_processing">处理中…</string>
+    <string name="sticker_export_failed">保存失败，请重试</string>
+    <string name="canvas_editor_title">画布编辑</string>
+    <string name="canvas_editor_hint">拖动移动 · 右下角拖动缩放旋转 · 双指缩放</string>
+    <string name="canvas_editor_add_images">添加图片</string>
+    <string name="canvas_editor_max_images">最多选择 %1$d 张图片</string>
+    <string name="canvas_editor_saved">已保存到相册</string>
+    <string name="canvas_editor_bg_color">画布底色</string>
+    <string name="canvas_editor_add_text">添加文字</string>
+    <string name="canvas_text_dialog_title">文字贴图</string>
+    <string name="canvas_text_input_hint">输入文字内容</string>
+    <string name="canvas_text_orientation_label">排列方向</string>
+    <string name="canvas_text_orientation_horizontal">横向</string>
+    <string name="canvas_text_orientation_vertical">竖向</string>
+    <string name="canvas_text_add_confirm">添加到画布</string>
+    <string name="canvas_text_color_label">文字颜色</string>
+    <string name="canvas_text_color_hint">点击下方色块选择颜色</string>
+    <string name="canvas_text_color_black">黑色</string>
+    <string name="canvas_text_color_white">白色</string>
+    <string name="canvas_text_color_gray">灰色</string>
+    <string name="canvas_text_color_red">红色</string>
+    <string name="canvas_text_color_orange">橙色</string>
+    <string name="canvas_text_color_yellow">黄色</string>
+    <string name="canvas_text_color_green">绿色</string>
+    <string name="canvas_text_color_blue">蓝色</string>
+    <string name="canvas_text_color_purple">紫色</string>
+    <string name="canvas_text_color_pink">粉色</string>
+    <string name="canvas_bg_white">白色</string>
+    <string name="canvas_bg_light_gray">浅灰</string>
+    <string name="canvas_bg_gray">灰色</string>
+    <string name="canvas_bg_black">黑色</string>
+    <string name="canvas_bg_blue">浅蓝</string>
+    <string name="canvas_bg_cream">米黄</string>
+    <string name="canvas_bg_pink">浅粉</string>
+    <string name="canvas_bg_mint">薄荷绿</string>
+    <string name="canvas_ratio_label">画布比例</string>
+    <string name="canvas_ratio_1_1">1:1</string>
+    <string name="canvas_ratio_9_16">9:16</string>
+    <string name="canvas_ratio_16_9">16:9</string>
+    <string name="canvas_ratio_3_4">3:4</string>
+    <string name="canvas_ratio_4_3">4:3</string>
+
+    <!-- Export -->
+    <string name="export_success_title">导出成功</string>
+    <string name="export_success_message">拼图已保存到相册</string>
+    <string name="export_success_done">完成</string>
+
+    <!-- Privacy -->
+    <string name="privacy_dialog_title">隐私政策与用户协议</string>
+    <string name="privacy_agree">同意并继续</string>
+    <string name="privacy_decline">不同意并退出</string>
+    <string name="privacy_policy_content">欢迎使用图像拼图。\n\n1. 我们仅在您主动选图、拍照或导出时申请相册/相机权限。\n\n2. 图片解码、拼图、滤镜等处理均在您的设备本地完成，默认不上传原图至任何服务器。\n\n3. 导出文件保存至系统相册，由您自行管理。\n\n4. 如需删除本地数据，卸载应用或清除应用数据即可。\n\n继续使用即表示您已阅读并同意上述说明。</string>
+</resources>

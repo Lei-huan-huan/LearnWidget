@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/cmake_install.cmake",
+		"/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/simd/cmake_install.cmake",
+		"/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/md5/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

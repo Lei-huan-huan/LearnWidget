@@ -1,0 +1,2926 @@
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
+      - "CMakeLists.txt:7 (project)"
+    mode: "program"
+    variable: "CMAKE_UNAME"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "uname"
+    candidate_directories:
+      - "/Users/leihuanhuan/.rbenv/shims/"
+      - "/Users/leihuanhuan/.rbenv/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin/"
+      - "/opt/homebrew/opt/openssl@3/bin/"
+      - "/Users/leihuanhuan/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/usr/local/share/dotnet/"
+      - "/Users/leihuanhuan/.dotnet/tools/"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
+      - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin/"
+      - "/Users/leihuanhuan/miniforge3/bin/"
+      - "/Users/leihuanhuan/miniforge3/condabin/"
+      - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts/"
+      - "/Applications/Tuanjie Cowork.app/Contents/MacOS/"
+      - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin/"
+      - "/Users/leihuanhuan/Library/Android/sdk/tools/"
+      - "/Users/leihuanhuan/Library/Android/sdk/platform-tools/"
+      - "/Users/leihuanhuan/ndk/android-ndk-r10e/"
+      - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin/"
+      - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin/"
+      - "/opt/homebrew/Cellar/ffmpeg/bin/"
+      - "/usr/local/ffmpeg/bin/"
+    searched_directories:
+      - "/Users/leihuanhuan/.rbenv/shims/uname"
+      - "/Users/leihuanhuan/.rbenv/bin/uname"
+      - "/opt/homebrew/sbin/uname"
+      - "/opt/homebrew/bin/uname"
+      - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin/uname"
+      - "/opt/homebrew/opt/openssl@3/bin/uname"
+      - "/Users/leihuanhuan/bin/uname"
+      - "/usr/local/bin/uname"
+      - "/System/Cryptexes/App/usr/bin/uname"
+    found: "/usr/bin/uname"
+    search_context:
+      ENV{PATH}:
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/opt/homebrew/sbin"
+        - "/opt/homebrew/bin"
+        - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin"
+        - "/opt/homebrew/opt/openssl@3/bin"
+        - "/Users/leihuanhuan/bin"
+        - "/usr/local/bin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Applications/VMware Fusion.app/Contents/Public"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
+        - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin"
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/Users/leihuanhuan/miniforge3/bin"
+        - "/Users/leihuanhuan/miniforge3/condabin"
+        - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin"
+        - "/opt/homebrew/opt/openssl@3/bin"
+        - "/Users/leihuanhuan/bin"
+        - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+        - "/Users/leihuanhuan/Library/Android/sdk/tools"
+        - "/Users/leihuanhuan/Library/Android/sdk/platform-tools"
+        - "/Users/leihuanhuan/ndk/android-ndk-r10e"
+        - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin"
+        - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin"
+        - "/opt/homebrew/Cellar/ffmpeg/bin"
+        - "/usr/local/ffmpeg/bin"
+        - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+        - "/Users/leihuanhuan/Library/Android/sdk/tools"
+        - "/Users/leihuanhuan/Library/Android/sdk/platform-tools"
+        - "/Users/leihuanhuan/ndk/android-ndk-r10e"
+        - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin"
+        - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin"
+        - "/opt/homebrew/Cellar/ffmpeg/bin"
+        - "/usr/local/ffmpeg/bin"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+      CMAKE_INSTALL_PREFIX: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/src/main/cpp/third_party/libjpeg-turbo/prebuilt/arm64-v8a"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineSystem.cmake:207 (message)"
+      - "CMakeLists.txt:7 (project)"
+    message: |
+      The target system is: Android - 1 - aarch64
+      The host system is: Darwin - 25.5.0 - arm64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeUnixFindMake.cmake:5 (find_program)"
+      - "CMakeLists.txt:7 (project)"
+    mode: "program"
+    variable: "CMAKE_MAKE_PROGRAM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gmake"
+      - "make"
+      - "smake"
+    candidate_directories:
+      - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/"
+      - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sbin/"
+      - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/"
+      - "/Users/leihuanhuan/.rbenv/shims/"
+      - "/Users/leihuanhuan/.rbenv/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin/"
+      - "/opt/homebrew/opt/openssl@3/bin/"
+      - "/Users/leihuanhuan/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/usr/local/share/dotnet/"
+      - "/Users/leihuanhuan/.dotnet/tools/"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
+      - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin/"
+      - "/Users/leihuanhuan/miniforge3/bin/"
+      - "/Users/leihuanhuan/miniforge3/condabin/"
+      - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts/"
+      - "/Applications/Tuanjie Cowork.app/Contents/MacOS/"
+      - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin/"
+      - "/Users/leihuanhuan/Library/Android/sdk/tools/"
+      - "/Users/leihuanhuan/Library/Android/sdk/platform-tools/"
+      - "/Users/leihuanhuan/ndk/android-ndk-r10e/"
+      - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin/"
+      - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin/"
+      - "/opt/homebrew/Cellar/ffmpeg/bin/"
+      - "/usr/local/ffmpeg/bin/"
+      - "/usr/lib/aarch64-linux-android/24/bin/"
+      - "/usr/lib/aarch64-linux-android/24/sbin/"
+      - "/usr/lib/aarch64-linux-android/24/"
+    searched_directories:
+      - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/gmake"
+      - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sbin/gmake"
+      - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/gmake"
+      - "/Users/leihuanhuan/.rbenv/shims/gmake"
+      - "/Users/leihuanhuan/.rbenv/bin/gmake"
+      - "/opt/homebrew/sbin/gmake"
+      - "/opt/homebrew/bin/gmake"
+      - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin/gmake"
+      - "/opt/homebrew/opt/openssl@3/bin/gmake"
+      - "/Users/leihuanhuan/bin/gmake"
+      - "/usr/local/bin/gmake"
+      - "/System/Cryptexes/App/usr/bin/gmake"
+      - "/usr/bin/gmake"
+      - "/bin/gmake"
+      - "/usr/sbin/gmake"
+      - "/sbin/gmake"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/gmake"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/gmake"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/gmake"
+      - "/pkg/env/global/bin/gmake"
+      - "/Library/Apple/usr/bin/gmake"
+      - "/Applications/VMware Fusion.app/Contents/Public/gmake"
+      - "/usr/local/share/dotnet/gmake"
+      - "/Users/leihuanhuan/.dotnet/tools/gmake"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/gmake"
+      - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin/gmake"
+      - "/Users/leihuanhuan/miniforge3/bin/gmake"
+      - "/Users/leihuanhuan/miniforge3/condabin/gmake"
+      - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts/gmake"
+      - "/Applications/Tuanjie Cowork.app/Contents/MacOS/gmake"
+      - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin/gmake"
+      - "/Users/leihuanhuan/Library/Android/sdk/tools/gmake"
+      - "/Users/leihuanhuan/Library/Android/sdk/platform-tools/gmake"
+      - "/Users/leihuanhuan/ndk/android-ndk-r10e/gmake"
+      - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin/gmake"
+      - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin/gmake"
+      - "/opt/homebrew/Cellar/ffmpeg/bin/gmake"
+      - "/usr/local/ffmpeg/bin/gmake"
+      - "/usr/lib/aarch64-linux-android/24/bin/gmake"
+      - "/usr/lib/aarch64-linux-android/24/sbin/gmake"
+      - "/usr/lib/aarch64-linux-android/24/gmake"
+      - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/make"
+      - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sbin/make"
+      - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/make"
+      - "/Users/leihuanhuan/.rbenv/shims/make"
+      - "/Users/leihuanhuan/.rbenv/bin/make"
+      - "/opt/homebrew/sbin/make"
+      - "/opt/homebrew/bin/make"
+      - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin/make"
+      - "/opt/homebrew/opt/openssl@3/bin/make"
+      - "/Users/leihuanhuan/bin/make"
+      - "/usr/local/bin/make"
+      - "/System/Cryptexes/App/usr/bin/make"
+    found: "/usr/bin/make"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64"
+      ENV{PATH}:
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/opt/homebrew/sbin"
+        - "/opt/homebrew/bin"
+        - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin"
+        - "/opt/homebrew/opt/openssl@3/bin"
+        - "/Users/leihuanhuan/bin"
+        - "/usr/local/bin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Applications/VMware Fusion.app/Contents/Public"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
+        - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin"
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/Users/leihuanhuan/miniforge3/bin"
+        - "/Users/leihuanhuan/miniforge3/condabin"
+        - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin"
+        - "/opt/homebrew/opt/openssl@3/bin"
+        - "/Users/leihuanhuan/bin"
+        - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+        - "/Users/leihuanhuan/Library/Android/sdk/tools"
+        - "/Users/leihuanhuan/Library/Android/sdk/platform-tools"
+        - "/Users/leihuanhuan/ndk/android-ndk-r10e"
+        - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin"
+        - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin"
+        - "/opt/homebrew/Cellar/ffmpeg/bin"
+        - "/usr/local/ffmpeg/bin"
+        - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+        - "/Users/leihuanhuan/Library/Android/sdk/tools"
+        - "/Users/leihuanhuan/Library/Android/sdk/platform-tools"
+        - "/Users/leihuanhuan/ndk/android-ndk-r10e"
+        - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin"
+        - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin"
+        - "/opt/homebrew/Cellar/ffmpeg/bin"
+        - "/usr/local/ffmpeg/bin"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+      CMAKE_INSTALL_PREFIX: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/src/main/cpp/third_party/libjpeg-turbo/prebuilt/arm64-v8a"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/lib/aarch64-linux-android/24"
+      CMAKE_SYSROOT: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot"
+      CMAKE_FIND_ROOT_PATH: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:7 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "/opt/homebrew/share/cmake/Modules/"
+    found: "/opt/homebrew/share/cmake/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64"
+      ENV{PATH}:
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/opt/homebrew/sbin"
+        - "/opt/homebrew/bin"
+        - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin"
+        - "/opt/homebrew/opt/openssl@3/bin"
+        - "/Users/leihuanhuan/bin"
+        - "/usr/local/bin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Applications/VMware Fusion.app/Contents/Public"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
+        - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin"
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/Users/leihuanhuan/miniforge3/bin"
+        - "/Users/leihuanhuan/miniforge3/condabin"
+        - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin"
+        - "/opt/homebrew/opt/openssl@3/bin"
+        - "/Users/leihuanhuan/bin"
+        - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+        - "/Users/leihuanhuan/Library/Android/sdk/tools"
+        - "/Users/leihuanhuan/Library/Android/sdk/platform-tools"
+        - "/Users/leihuanhuan/ndk/android-ndk-r10e"
+        - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin"
+        - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin"
+        - "/opt/homebrew/Cellar/ffmpeg/bin"
+        - "/usr/local/ffmpeg/bin"
+        - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+        - "/Users/leihuanhuan/Library/Android/sdk/tools"
+        - "/Users/leihuanhuan/Library/Android/sdk/platform-tools"
+        - "/Users/leihuanhuan/ndk/android-ndk-r10e"
+        - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin"
+        - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin"
+        - "/opt/homebrew/Cellar/ffmpeg/bin"
+        - "/usr/local/ffmpeg/bin"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+      CMAKE_INSTALL_PREFIX: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/src/main/cpp/third_party/libjpeg-turbo/prebuilt/arm64-v8a"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/lib/aarch64-linux-android/24"
+      CMAKE_SYSROOT: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot"
+      CMAKE_FIND_ROOT_PATH: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:7 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang 
+      Build flags: -g;-DANDROID;-fdata-sections;-ffunction-sections;-funwind-tables;-fstack-protector-strong;-no-canonical-prefixes;-D_FORTIFY_SOURCE=2;-Wformat;-Werror=format-security
+      Id flags: -c;--target=aarch64-none-linux-android24 
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CMakeCCompilerId.o"
+      
+      The C compiler identification is Clang, found in:
+        /Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/4.3.1/CompilerIdC/CMakeCCompilerId.o
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:7 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ld.lld"
+      - "ld"
+    candidate_directories:
+      - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/"
+      - "/Users/leihuanhuan/.rbenv/shims/"
+      - "/Users/leihuanhuan/.rbenv/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin/"
+      - "/opt/homebrew/opt/openssl@3/bin/"
+      - "/Users/leihuanhuan/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/usr/local/share/dotnet/"
+      - "/Users/leihuanhuan/.dotnet/tools/"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
+      - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin/"
+      - "/Users/leihuanhuan/miniforge3/bin/"
+      - "/Users/leihuanhuan/miniforge3/condabin/"
+      - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts/"
+      - "/Applications/Tuanjie Cowork.app/Contents/MacOS/"
+      - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin/"
+      - "/Users/leihuanhuan/Library/Android/sdk/tools/"
+      - "/Users/leihuanhuan/Library/Android/sdk/platform-tools/"
+      - "/Users/leihuanhuan/ndk/android-ndk-r10e/"
+      - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin/"
+      - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin/"
+      - "/opt/homebrew/Cellar/ffmpeg/bin/"
+      - "/usr/local/ffmpeg/bin/"
+      - "/usr/lib/aarch64-linux-android/24/bin/"
+      - "/usr/lib/aarch64-linux-android/24/sbin/"
+      - "/usr/lib/aarch64-linux-android/24/"
+    found: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/ld.lld"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64"
+      ENV{PATH}:
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/opt/homebrew/sbin"
+        - "/opt/homebrew/bin"
+        - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin"
+        - "/opt/homebrew/opt/openssl@3/bin"
+        - "/Users/leihuanhuan/bin"
+        - "/usr/local/bin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Applications/VMware Fusion.app/Contents/Public"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
+        - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin"
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/Users/leihuanhuan/miniforge3/bin"
+        - "/Users/leihuanhuan/miniforge3/condabin"
+        - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin"
+        - "/opt/homebrew/opt/openssl@3/bin"
+        - "/Users/leihuanhuan/bin"
+        - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+        - "/Users/leihuanhuan/Library/Android/sdk/tools"
+        - "/Users/leihuanhuan/Library/Android/sdk/platform-tools"
+        - "/Users/leihuanhuan/ndk/android-ndk-r10e"
+        - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin"
+        - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin"
+        - "/opt/homebrew/Cellar/ffmpeg/bin"
+        - "/usr/local/ffmpeg/bin"
+        - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+        - "/Users/leihuanhuan/Library/Android/sdk/tools"
+        - "/Users/leihuanhuan/Library/Android/sdk/platform-tools"
+        - "/Users/leihuanhuan/ndk/android-ndk-r10e"
+        - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin"
+        - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin"
+        - "/opt/homebrew/Cellar/ffmpeg/bin"
+        - "/usr/local/ffmpeg/bin"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+      CMAKE_INSTALL_PREFIX: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/src/main/cpp/third_party/libjpeg-turbo/prebuilt/arm64-v8a"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/lib/aarch64-linux-android/24"
+      CMAKE_SYSROOT: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot"
+      CMAKE_FIND_ROOT_PATH: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:7 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "llvm-nm"
+      - "nm"
+    candidate_directories:
+      - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/"
+      - "/Users/leihuanhuan/.rbenv/shims/"
+      - "/Users/leihuanhuan/.rbenv/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin/"
+      - "/opt/homebrew/opt/openssl@3/bin/"
+      - "/Users/leihuanhuan/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/usr/local/share/dotnet/"
+      - "/Users/leihuanhuan/.dotnet/tools/"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
+      - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin/"
+      - "/Users/leihuanhuan/miniforge3/bin/"
+      - "/Users/leihuanhuan/miniforge3/condabin/"
+      - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts/"
+      - "/Applications/Tuanjie Cowork.app/Contents/MacOS/"
+      - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin/"
+      - "/Users/leihuanhuan/Library/Android/sdk/tools/"
+      - "/Users/leihuanhuan/Library/Android/sdk/platform-tools/"
+      - "/Users/leihuanhuan/ndk/android-ndk-r10e/"
+      - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin/"
+      - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin/"
+      - "/opt/homebrew/Cellar/ffmpeg/bin/"
+      - "/usr/local/ffmpeg/bin/"
+      - "/usr/lib/aarch64-linux-android/24/bin/"
+      - "/usr/lib/aarch64-linux-android/24/sbin/"
+      - "/usr/lib/aarch64-linux-android/24/"
+    found: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/llvm-nm"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64"
+      ENV{PATH}:
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/opt/homebrew/sbin"
+        - "/opt/homebrew/bin"
+        - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin"
+        - "/opt/homebrew/opt/openssl@3/bin"
+        - "/Users/leihuanhuan/bin"
+        - "/usr/local/bin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Applications/VMware Fusion.app/Contents/Public"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
+        - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin"
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/Users/leihuanhuan/miniforge3/bin"
+        - "/Users/leihuanhuan/miniforge3/condabin"
+        - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin"
+        - "/opt/homebrew/opt/openssl@3/bin"
+        - "/Users/leihuanhuan/bin"
+        - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+        - "/Users/leihuanhuan/Library/Android/sdk/tools"
+        - "/Users/leihuanhuan/Library/Android/sdk/platform-tools"
+        - "/Users/leihuanhuan/ndk/android-ndk-r10e"
+        - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin"
+        - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin"
+        - "/opt/homebrew/Cellar/ffmpeg/bin"
+        - "/usr/local/ffmpeg/bin"
+        - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+        - "/Users/leihuanhuan/Library/Android/sdk/tools"
+        - "/Users/leihuanhuan/Library/Android/sdk/platform-tools"
+        - "/Users/leihuanhuan/ndk/android-ndk-r10e"
+        - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin"
+        - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin"
+        - "/opt/homebrew/Cellar/ffmpeg/bin"
+        - "/usr/local/ffmpeg/bin"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+      CMAKE_INSTALL_PREFIX: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/src/main/cpp/third_party/libjpeg-turbo/prebuilt/arm64-v8a"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/lib/aarch64-linux-android/24"
+      CMAKE_SYSROOT: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot"
+      CMAKE_FIND_ROOT_PATH: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:7 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "llvm-objdump"
+      - "objdump"
+    candidate_directories:
+      - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/"
+      - "/Users/leihuanhuan/.rbenv/shims/"
+      - "/Users/leihuanhuan/.rbenv/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin/"
+      - "/opt/homebrew/opt/openssl@3/bin/"
+      - "/Users/leihuanhuan/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/usr/local/share/dotnet/"
+      - "/Users/leihuanhuan/.dotnet/tools/"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
+      - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin/"
+      - "/Users/leihuanhuan/miniforge3/bin/"
+      - "/Users/leihuanhuan/miniforge3/condabin/"
+      - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts/"
+      - "/Applications/Tuanjie Cowork.app/Contents/MacOS/"
+      - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin/"
+      - "/Users/leihuanhuan/Library/Android/sdk/tools/"
+      - "/Users/leihuanhuan/Library/Android/sdk/platform-tools/"
+      - "/Users/leihuanhuan/ndk/android-ndk-r10e/"
+      - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin/"
+      - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin/"
+      - "/opt/homebrew/Cellar/ffmpeg/bin/"
+      - "/usr/local/ffmpeg/bin/"
+      - "/usr/lib/aarch64-linux-android/24/bin/"
+      - "/usr/lib/aarch64-linux-android/24/sbin/"
+      - "/usr/lib/aarch64-linux-android/24/"
+    found: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/llvm-objdump"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64"
+      ENV{PATH}:
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/opt/homebrew/sbin"
+        - "/opt/homebrew/bin"
+        - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin"
+        - "/opt/homebrew/opt/openssl@3/bin"
+        - "/Users/leihuanhuan/bin"
+        - "/usr/local/bin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Applications/VMware Fusion.app/Contents/Public"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
+        - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin"
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/Users/leihuanhuan/miniforge3/bin"
+        - "/Users/leihuanhuan/miniforge3/condabin"
+        - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin"
+        - "/opt/homebrew/opt/openssl@3/bin"
+        - "/Users/leihuanhuan/bin"
+        - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+        - "/Users/leihuanhuan/Library/Android/sdk/tools"
+        - "/Users/leihuanhuan/Library/Android/sdk/platform-tools"
+        - "/Users/leihuanhuan/ndk/android-ndk-r10e"
+        - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin"
+        - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin"
+        - "/opt/homebrew/Cellar/ffmpeg/bin"
+        - "/usr/local/ffmpeg/bin"
+        - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+        - "/Users/leihuanhuan/Library/Android/sdk/tools"
+        - "/Users/leihuanhuan/Library/Android/sdk/platform-tools"
+        - "/Users/leihuanhuan/ndk/android-ndk-r10e"
+        - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin"
+        - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin"
+        - "/opt/homebrew/Cellar/ffmpeg/bin"
+        - "/usr/local/ffmpeg/bin"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+      CMAKE_INSTALL_PREFIX: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/src/main/cpp/third_party/libjpeg-turbo/prebuilt/arm64-v8a"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/lib/aarch64-linux-android/24"
+      CMAKE_SYSROOT: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot"
+      CMAKE_FIND_ROOT_PATH: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:7 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "llvm-objcopy"
+      - "objcopy"
+    candidate_directories:
+      - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/"
+      - "/Users/leihuanhuan/.rbenv/shims/"
+      - "/Users/leihuanhuan/.rbenv/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin/"
+      - "/opt/homebrew/opt/openssl@3/bin/"
+      - "/Users/leihuanhuan/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/usr/local/share/dotnet/"
+      - "/Users/leihuanhuan/.dotnet/tools/"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
+      - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin/"
+      - "/Users/leihuanhuan/miniforge3/bin/"
+      - "/Users/leihuanhuan/miniforge3/condabin/"
+      - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts/"
+      - "/Applications/Tuanjie Cowork.app/Contents/MacOS/"
+      - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin/"
+      - "/Users/leihuanhuan/Library/Android/sdk/tools/"
+      - "/Users/leihuanhuan/Library/Android/sdk/platform-tools/"
+      - "/Users/leihuanhuan/ndk/android-ndk-r10e/"
+      - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin/"
+      - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin/"
+      - "/opt/homebrew/Cellar/ffmpeg/bin/"
+      - "/usr/local/ffmpeg/bin/"
+      - "/usr/lib/aarch64-linux-android/24/bin/"
+      - "/usr/lib/aarch64-linux-android/24/sbin/"
+      - "/usr/lib/aarch64-linux-android/24/"
+    found: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/llvm-objcopy"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64"
+      ENV{PATH}:
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/opt/homebrew/sbin"
+        - "/opt/homebrew/bin"
+        - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin"
+        - "/opt/homebrew/opt/openssl@3/bin"
+        - "/Users/leihuanhuan/bin"
+        - "/usr/local/bin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Applications/VMware Fusion.app/Contents/Public"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
+        - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin"
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/Users/leihuanhuan/miniforge3/bin"
+        - "/Users/leihuanhuan/miniforge3/condabin"
+        - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin"
+        - "/opt/homebrew/opt/openssl@3/bin"
+        - "/Users/leihuanhuan/bin"
+        - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+        - "/Users/leihuanhuan/Library/Android/sdk/tools"
+        - "/Users/leihuanhuan/Library/Android/sdk/platform-tools"
+        - "/Users/leihuanhuan/ndk/android-ndk-r10e"
+        - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin"
+        - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin"
+        - "/opt/homebrew/Cellar/ffmpeg/bin"
+        - "/usr/local/ffmpeg/bin"
+        - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+        - "/Users/leihuanhuan/Library/Android/sdk/tools"
+        - "/Users/leihuanhuan/Library/Android/sdk/platform-tools"
+        - "/Users/leihuanhuan/ndk/android-ndk-r10e"
+        - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin"
+        - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin"
+        - "/opt/homebrew/Cellar/ffmpeg/bin"
+        - "/usr/local/ffmpeg/bin"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+      CMAKE_INSTALL_PREFIX: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/src/main/cpp/third_party/libjpeg-turbo/prebuilt/arm64-v8a"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/lib/aarch64-linux-android/24"
+      CMAKE_SYSROOT: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot"
+      CMAKE_FIND_ROOT_PATH: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:7 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "llvm-readelf"
+      - "readelf"
+    candidate_directories:
+      - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/"
+      - "/Users/leihuanhuan/.rbenv/shims/"
+      - "/Users/leihuanhuan/.rbenv/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin/"
+      - "/opt/homebrew/opt/openssl@3/bin/"
+      - "/Users/leihuanhuan/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/usr/local/share/dotnet/"
+      - "/Users/leihuanhuan/.dotnet/tools/"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
+      - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin/"
+      - "/Users/leihuanhuan/miniforge3/bin/"
+      - "/Users/leihuanhuan/miniforge3/condabin/"
+      - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts/"
+      - "/Applications/Tuanjie Cowork.app/Contents/MacOS/"
+      - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin/"
+      - "/Users/leihuanhuan/Library/Android/sdk/tools/"
+      - "/Users/leihuanhuan/Library/Android/sdk/platform-tools/"
+      - "/Users/leihuanhuan/ndk/android-ndk-r10e/"
+      - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin/"
+      - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin/"
+      - "/opt/homebrew/Cellar/ffmpeg/bin/"
+      - "/usr/local/ffmpeg/bin/"
+      - "/usr/lib/aarch64-linux-android/24/bin/"
+      - "/usr/lib/aarch64-linux-android/24/sbin/"
+      - "/usr/lib/aarch64-linux-android/24/"
+    found: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/llvm-readelf"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64"
+      ENV{PATH}:
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/opt/homebrew/sbin"
+        - "/opt/homebrew/bin"
+        - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin"
+        - "/opt/homebrew/opt/openssl@3/bin"
+        - "/Users/leihuanhuan/bin"
+        - "/usr/local/bin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Applications/VMware Fusion.app/Contents/Public"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
+        - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin"
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/Users/leihuanhuan/miniforge3/bin"
+        - "/Users/leihuanhuan/miniforge3/condabin"
+        - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin"
+        - "/opt/homebrew/opt/openssl@3/bin"
+        - "/Users/leihuanhuan/bin"
+        - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+        - "/Users/leihuanhuan/Library/Android/sdk/tools"
+        - "/Users/leihuanhuan/Library/Android/sdk/platform-tools"
+        - "/Users/leihuanhuan/ndk/android-ndk-r10e"
+        - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin"
+        - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin"
+        - "/opt/homebrew/Cellar/ffmpeg/bin"
+        - "/usr/local/ffmpeg/bin"
+        - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+        - "/Users/leihuanhuan/Library/Android/sdk/tools"
+        - "/Users/leihuanhuan/Library/Android/sdk/platform-tools"
+        - "/Users/leihuanhuan/ndk/android-ndk-r10e"
+        - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin"
+        - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin"
+        - "/opt/homebrew/Cellar/ffmpeg/bin"
+        - "/usr/local/ffmpeg/bin"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+      CMAKE_INSTALL_PREFIX: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/src/main/cpp/third_party/libjpeg-turbo/prebuilt/arm64-v8a"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/lib/aarch64-linux-android/24"
+      CMAKE_SYSROOT: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot"
+      CMAKE_FIND_ROOT_PATH: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:7 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "llvm-dlltool"
+      - "dlltool"
+    candidate_directories:
+      - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/"
+      - "/Users/leihuanhuan/.rbenv/shims/"
+      - "/Users/leihuanhuan/.rbenv/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin/"
+      - "/opt/homebrew/opt/openssl@3/bin/"
+      - "/Users/leihuanhuan/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/usr/local/share/dotnet/"
+      - "/Users/leihuanhuan/.dotnet/tools/"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
+      - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin/"
+      - "/Users/leihuanhuan/miniforge3/bin/"
+      - "/Users/leihuanhuan/miniforge3/condabin/"
+      - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts/"
+      - "/Applications/Tuanjie Cowork.app/Contents/MacOS/"
+      - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin/"
+      - "/Users/leihuanhuan/Library/Android/sdk/tools/"
+      - "/Users/leihuanhuan/Library/Android/sdk/platform-tools/"
+      - "/Users/leihuanhuan/ndk/android-ndk-r10e/"
+      - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin/"
+      - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin/"
+      - "/opt/homebrew/Cellar/ffmpeg/bin/"
+      - "/usr/local/ffmpeg/bin/"
+      - "/usr/lib/aarch64-linux-android/24/bin/"
+      - "/usr/lib/aarch64-linux-android/24/sbin/"
+      - "/usr/lib/aarch64-linux-android/24/"
+    found: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/llvm-dlltool"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64"
+      ENV{PATH}:
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/opt/homebrew/sbin"
+        - "/opt/homebrew/bin"
+        - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin"
+        - "/opt/homebrew/opt/openssl@3/bin"
+        - "/Users/leihuanhuan/bin"
+        - "/usr/local/bin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Applications/VMware Fusion.app/Contents/Public"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
+        - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin"
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/Users/leihuanhuan/miniforge3/bin"
+        - "/Users/leihuanhuan/miniforge3/condabin"
+        - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin"
+        - "/opt/homebrew/opt/openssl@3/bin"
+        - "/Users/leihuanhuan/bin"
+        - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+        - "/Users/leihuanhuan/Library/Android/sdk/tools"
+        - "/Users/leihuanhuan/Library/Android/sdk/platform-tools"
+        - "/Users/leihuanhuan/ndk/android-ndk-r10e"
+        - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin"
+        - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin"
+        - "/opt/homebrew/Cellar/ffmpeg/bin"
+        - "/usr/local/ffmpeg/bin"
+        - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+        - "/Users/leihuanhuan/Library/Android/sdk/tools"
+        - "/Users/leihuanhuan/Library/Android/sdk/platform-tools"
+        - "/Users/leihuanhuan/ndk/android-ndk-r10e"
+        - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin"
+        - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin"
+        - "/opt/homebrew/Cellar/ffmpeg/bin"
+        - "/usr/local/ffmpeg/bin"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+      CMAKE_INSTALL_PREFIX: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/src/main/cpp/third_party/libjpeg-turbo/prebuilt/arm64-v8a"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/lib/aarch64-linux-android/24"
+      CMAKE_SYSROOT: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot"
+      CMAKE_FIND_ROOT_PATH: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:7 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "llvm-addr2line"
+      - "addr2line"
+    candidate_directories:
+      - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/"
+      - "/Users/leihuanhuan/.rbenv/shims/"
+      - "/Users/leihuanhuan/.rbenv/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin/"
+      - "/opt/homebrew/opt/openssl@3/bin/"
+      - "/Users/leihuanhuan/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/usr/local/share/dotnet/"
+      - "/Users/leihuanhuan/.dotnet/tools/"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
+      - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin/"
+      - "/Users/leihuanhuan/miniforge3/bin/"
+      - "/Users/leihuanhuan/miniforge3/condabin/"
+      - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts/"
+      - "/Applications/Tuanjie Cowork.app/Contents/MacOS/"
+      - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin/"
+      - "/Users/leihuanhuan/Library/Android/sdk/tools/"
+      - "/Users/leihuanhuan/Library/Android/sdk/platform-tools/"
+      - "/Users/leihuanhuan/ndk/android-ndk-r10e/"
+      - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin/"
+      - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin/"
+      - "/opt/homebrew/Cellar/ffmpeg/bin/"
+      - "/usr/local/ffmpeg/bin/"
+      - "/usr/lib/aarch64-linux-android/24/bin/"
+      - "/usr/lib/aarch64-linux-android/24/sbin/"
+      - "/usr/lib/aarch64-linux-android/24/"
+    found: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/llvm-addr2line"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64"
+      ENV{PATH}:
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/opt/homebrew/sbin"
+        - "/opt/homebrew/bin"
+        - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin"
+        - "/opt/homebrew/opt/openssl@3/bin"
+        - "/Users/leihuanhuan/bin"
+        - "/usr/local/bin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Applications/VMware Fusion.app/Contents/Public"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
+        - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin"
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/Users/leihuanhuan/miniforge3/bin"
+        - "/Users/leihuanhuan/miniforge3/condabin"
+        - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin"
+        - "/opt/homebrew/opt/openssl@3/bin"
+        - "/Users/leihuanhuan/bin"
+        - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+        - "/Users/leihuanhuan/Library/Android/sdk/tools"
+        - "/Users/leihuanhuan/Library/Android/sdk/platform-tools"
+        - "/Users/leihuanhuan/ndk/android-ndk-r10e"
+        - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin"
+        - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin"
+        - "/opt/homebrew/Cellar/ffmpeg/bin"
+        - "/usr/local/ffmpeg/bin"
+        - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+        - "/Users/leihuanhuan/Library/Android/sdk/tools"
+        - "/Users/leihuanhuan/Library/Android/sdk/platform-tools"
+        - "/Users/leihuanhuan/ndk/android-ndk-r10e"
+        - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin"
+        - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin"
+        - "/opt/homebrew/Cellar/ffmpeg/bin"
+        - "/usr/local/ffmpeg/bin"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+      CMAKE_INSTALL_PREFIX: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/src/main/cpp/third_party/libjpeg-turbo/prebuilt/arm64-v8a"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/lib/aarch64-linux-android/24"
+      CMAKE_SYSROOT: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot"
+      CMAKE_FIND_ROOT_PATH: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:7 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tapi"
+    candidate_directories:
+      - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/"
+      - "/Users/leihuanhuan/.rbenv/shims/"
+      - "/Users/leihuanhuan/.rbenv/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin/"
+      - "/opt/homebrew/opt/openssl@3/bin/"
+      - "/Users/leihuanhuan/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/usr/local/share/dotnet/"
+      - "/Users/leihuanhuan/.dotnet/tools/"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
+      - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin/"
+      - "/Users/leihuanhuan/miniforge3/bin/"
+      - "/Users/leihuanhuan/miniforge3/condabin/"
+      - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts/"
+      - "/Applications/Tuanjie Cowork.app/Contents/MacOS/"
+      - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin/"
+      - "/Users/leihuanhuan/Library/Android/sdk/tools/"
+      - "/Users/leihuanhuan/Library/Android/sdk/platform-tools/"
+      - "/Users/leihuanhuan/ndk/android-ndk-r10e/"
+      - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin/"
+      - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin/"
+      - "/opt/homebrew/Cellar/ffmpeg/bin/"
+      - "/usr/local/ffmpeg/bin/"
+      - "/usr/lib/aarch64-linux-android/24/bin/"
+      - "/usr/lib/aarch64-linux-android/24/sbin/"
+      - "/usr/lib/aarch64-linux-android/24/"
+    searched_directories:
+      - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/tapi"
+      - "/Users/leihuanhuan/.rbenv/shims/tapi"
+      - "/Users/leihuanhuan/.rbenv/bin/tapi"
+      - "/opt/homebrew/sbin/tapi"
+      - "/opt/homebrew/bin/tapi"
+      - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin/tapi"
+      - "/opt/homebrew/opt/openssl@3/bin/tapi"
+      - "/Users/leihuanhuan/bin/tapi"
+      - "/usr/local/bin/tapi"
+      - "/System/Cryptexes/App/usr/bin/tapi"
+      - "/usr/bin/tapi"
+      - "/bin/tapi"
+      - "/usr/sbin/tapi"
+      - "/sbin/tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/tapi"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/tapi"
+      - "/pkg/env/global/bin/tapi"
+      - "/Library/Apple/usr/bin/tapi"
+      - "/Applications/VMware Fusion.app/Contents/Public/tapi"
+      - "/usr/local/share/dotnet/tapi"
+      - "/Users/leihuanhuan/.dotnet/tools/tapi"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/tapi"
+      - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin/tapi"
+      - "/Users/leihuanhuan/miniforge3/bin/tapi"
+      - "/Users/leihuanhuan/miniforge3/condabin/tapi"
+      - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts/tapi"
+      - "/Applications/Tuanjie Cowork.app/Contents/MacOS/tapi"
+      - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin/tapi"
+      - "/Users/leihuanhuan/Library/Android/sdk/tools/tapi"
+      - "/Users/leihuanhuan/Library/Android/sdk/platform-tools/tapi"
+      - "/Users/leihuanhuan/ndk/android-ndk-r10e/tapi"
+      - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin/tapi"
+      - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin/tapi"
+      - "/opt/homebrew/Cellar/ffmpeg/bin/tapi"
+      - "/usr/local/ffmpeg/bin/tapi"
+      - "/usr/lib/aarch64-linux-android/24/bin/tapi"
+      - "/usr/lib/aarch64-linux-android/24/sbin/tapi"
+      - "/usr/lib/aarch64-linux-android/24/tapi"
+    found: false
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64"
+      ENV{PATH}:
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/opt/homebrew/sbin"
+        - "/opt/homebrew/bin"
+        - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin"
+        - "/opt/homebrew/opt/openssl@3/bin"
+        - "/Users/leihuanhuan/bin"
+        - "/usr/local/bin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Applications/VMware Fusion.app/Contents/Public"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
+        - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin"
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/Users/leihuanhuan/miniforge3/bin"
+        - "/Users/leihuanhuan/miniforge3/condabin"
+        - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin"
+        - "/opt/homebrew/opt/openssl@3/bin"
+        - "/Users/leihuanhuan/bin"
+        - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+        - "/Users/leihuanhuan/Library/Android/sdk/tools"
+        - "/Users/leihuanhuan/Library/Android/sdk/platform-tools"
+        - "/Users/leihuanhuan/ndk/android-ndk-r10e"
+        - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin"
+        - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin"
+        - "/opt/homebrew/Cellar/ffmpeg/bin"
+        - "/usr/local/ffmpeg/bin"
+        - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+        - "/Users/leihuanhuan/Library/Android/sdk/tools"
+        - "/Users/leihuanhuan/Library/Android/sdk/platform-tools"
+        - "/Users/leihuanhuan/ndk/android-ndk-r10e"
+        - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin"
+        - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin"
+        - "/opt/homebrew/Cellar/ffmpeg/bin"
+        - "/usr/local/ffmpeg/bin"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+      CMAKE_INSTALL_PREFIX: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/src/main/cpp/third_party/libjpeg-turbo/prebuilt/arm64-v8a"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/lib/aarch64-linux-android/24"
+      CMAKE_SYSROOT: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot"
+      CMAKE_FIND_ROOT_PATH: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Compiler/Clang-FindBinUtils.cmake:26 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:7 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_AR"
+    description: "LLVM archiver"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "llvm-ar-18.0"
+      - "llvm-ar-18"
+      - "llvm-ar18"
+      - "llvm-ar"
+    candidate_directories:
+      - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/"
+      - "/Users/leihuanhuan/.rbenv/shims/"
+      - "/Users/leihuanhuan/.rbenv/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin/"
+      - "/opt/homebrew/opt/openssl@3/bin/"
+      - "/Users/leihuanhuan/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/usr/local/share/dotnet/"
+      - "/Users/leihuanhuan/.dotnet/tools/"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
+      - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin/"
+      - "/Users/leihuanhuan/miniforge3/bin/"
+      - "/Users/leihuanhuan/miniforge3/condabin/"
+      - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts/"
+      - "/Applications/Tuanjie Cowork.app/Contents/MacOS/"
+      - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin/"
+      - "/Users/leihuanhuan/Library/Android/sdk/tools/"
+      - "/Users/leihuanhuan/Library/Android/sdk/platform-tools/"
+      - "/Users/leihuanhuan/ndk/android-ndk-r10e/"
+      - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin/"
+      - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin/"
+      - "/opt/homebrew/Cellar/ffmpeg/bin/"
+      - "/usr/local/ffmpeg/bin/"
+      - "/usr/lib/aarch64-linux-android/24/bin/"
+      - "/usr/lib/aarch64-linux-android/24/sbin/"
+      - "/usr/lib/aarch64-linux-android/24/"
+    searched_directories:
+      - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/llvm-ar-18.0"
+      - "/Users/leihuanhuan/.rbenv/shims/llvm-ar-18.0"
+      - "/Users/leihuanhuan/.rbenv/bin/llvm-ar-18.0"
+      - "/opt/homebrew/sbin/llvm-ar-18.0"
+      - "/opt/homebrew/bin/llvm-ar-18.0"
+      - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin/llvm-ar-18.0"
+      - "/opt/homebrew/opt/openssl@3/bin/llvm-ar-18.0"
+      - "/Users/leihuanhuan/bin/llvm-ar-18.0"
+      - "/usr/local/bin/llvm-ar-18.0"
+      - "/System/Cryptexes/App/usr/bin/llvm-ar-18.0"
+      - "/usr/bin/llvm-ar-18.0"
+      - "/bin/llvm-ar-18.0"
+      - "/usr/sbin/llvm-ar-18.0"
+      - "/sbin/llvm-ar-18.0"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/llvm-ar-18.0"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/llvm-ar-18.0"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/llvm-ar-18.0"
+      - "/pkg/env/global/bin/llvm-ar-18.0"
+      - "/Library/Apple/usr/bin/llvm-ar-18.0"
+      - "/Applications/VMware Fusion.app/Contents/Public/llvm-ar-18.0"
+      - "/usr/local/share/dotnet/llvm-ar-18.0"
+      - "/Users/leihuanhuan/.dotnet/tools/llvm-ar-18.0"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/llvm-ar-18.0"
+      - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin/llvm-ar-18.0"
+      - "/Users/leihuanhuan/miniforge3/bin/llvm-ar-18.0"
+      - "/Users/leihuanhuan/miniforge3/condabin/llvm-ar-18.0"
+      - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts/llvm-ar-18.0"
+      - "/Applications/Tuanjie Cowork.app/Contents/MacOS/llvm-ar-18.0"
+      - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin/llvm-ar-18.0"
+      - "/Users/leihuanhuan/Library/Android/sdk/tools/llvm-ar-18.0"
+      - "/Users/leihuanhuan/Library/Android/sdk/platform-tools/llvm-ar-18.0"
+      - "/Users/leihuanhuan/ndk/android-ndk-r10e/llvm-ar-18.0"
+      - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin/llvm-ar-18.0"
+      - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin/llvm-ar-18.0"
+      - "/opt/homebrew/Cellar/ffmpeg/bin/llvm-ar-18.0"
+      - "/usr/local/ffmpeg/bin/llvm-ar-18.0"
+      - "/usr/lib/aarch64-linux-android/24/bin/llvm-ar-18.0"
+      - "/usr/lib/aarch64-linux-android/24/sbin/llvm-ar-18.0"
+      - "/usr/lib/aarch64-linux-android/24/llvm-ar-18.0"
+      - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/llvm-ar-18"
+      - "/Users/leihuanhuan/.rbenv/shims/llvm-ar-18"
+      - "/Users/leihuanhuan/.rbenv/bin/llvm-ar-18"
+      - "/opt/homebrew/sbin/llvm-ar-18"
+      - "/opt/homebrew/bin/llvm-ar-18"
+      - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin/llvm-ar-18"
+      - "/opt/homebrew/opt/openssl@3/bin/llvm-ar-18"
+      - "/Users/leihuanhuan/bin/llvm-ar-18"
+      - "/usr/local/bin/llvm-ar-18"
+      - "/System/Cryptexes/App/usr/bin/llvm-ar-18"
+      - "/usr/bin/llvm-ar-18"
+      - "/bin/llvm-ar-18"
+      - "/usr/sbin/llvm-ar-18"
+      - "/sbin/llvm-ar-18"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/llvm-ar-18"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/llvm-ar-18"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/llvm-ar-18"
+      - "/pkg/env/global/bin/llvm-ar-18"
+      - "/Library/Apple/usr/bin/llvm-ar-18"
+      - "/Applications/VMware Fusion.app/Contents/Public/llvm-ar-18"
+      - "/usr/local/share/dotnet/llvm-ar-18"
+      - "/Users/leihuanhuan/.dotnet/tools/llvm-ar-18"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/llvm-ar-18"
+      - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin/llvm-ar-18"
+      - "/Users/leihuanhuan/miniforge3/bin/llvm-ar-18"
+      - "/Users/leihuanhuan/miniforge3/condabin/llvm-ar-18"
+      - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts/llvm-ar-18"
+      - "/Applications/Tuanjie Cowork.app/Contents/MacOS/llvm-ar-18"
+      - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin/llvm-ar-18"
+      - "/Users/leihuanhuan/Library/Android/sdk/tools/llvm-ar-18"
+      - "/Users/leihuanhuan/Library/Android/sdk/platform-tools/llvm-ar-18"
+      - "/Users/leihuanhuan/ndk/android-ndk-r10e/llvm-ar-18"
+      - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin/llvm-ar-18"
+      - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin/llvm-ar-18"
+      - "/opt/homebrew/Cellar/ffmpeg/bin/llvm-ar-18"
+      - "/usr/local/ffmpeg/bin/llvm-ar-18"
+      - "/usr/lib/aarch64-linux-android/24/bin/llvm-ar-18"
+      - "/usr/lib/aarch64-linux-android/24/sbin/llvm-ar-18"
+      - "/usr/lib/aarch64-linux-android/24/llvm-ar-18"
+      - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/llvm-ar18"
+      - "/Users/leihuanhuan/.rbenv/shims/llvm-ar18"
+      - "/Users/leihuanhuan/.rbenv/bin/llvm-ar18"
+      - "/opt/homebrew/sbin/llvm-ar18"
+      - "/opt/homebrew/bin/llvm-ar18"
+      - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin/llvm-ar18"
+      - "/opt/homebrew/opt/openssl@3/bin/llvm-ar18"
+      - "/Users/leihuanhuan/bin/llvm-ar18"
+      - "/usr/local/bin/llvm-ar18"
+      - "/System/Cryptexes/App/usr/bin/llvm-ar18"
+      - "/usr/bin/llvm-ar18"
+      - "/bin/llvm-ar18"
+      - "/usr/sbin/llvm-ar18"
+      - "/sbin/llvm-ar18"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/llvm-ar18"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/llvm-ar18"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/llvm-ar18"
+      - "/pkg/env/global/bin/llvm-ar18"
+      - "/Library/Apple/usr/bin/llvm-ar18"
+      - "/Applications/VMware Fusion.app/Contents/Public/llvm-ar18"
+      - "/usr/local/share/dotnet/llvm-ar18"
+      - "/Users/leihuanhuan/.dotnet/tools/llvm-ar18"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/llvm-ar18"
+      - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin/llvm-ar18"
+      - "/Users/leihuanhuan/miniforge3/bin/llvm-ar18"
+      - "/Users/leihuanhuan/miniforge3/condabin/llvm-ar18"
+      - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts/llvm-ar18"
+      - "/Applications/Tuanjie Cowork.app/Contents/MacOS/llvm-ar18"
+      - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin/llvm-ar18"
+      - "/Users/leihuanhuan/Library/Android/sdk/tools/llvm-ar18"
+      - "/Users/leihuanhuan/Library/Android/sdk/platform-tools/llvm-ar18"
+      - "/Users/leihuanhuan/ndk/android-ndk-r10e/llvm-ar18"
+      - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin/llvm-ar18"
+      - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin/llvm-ar18"
+      - "/opt/homebrew/Cellar/ffmpeg/bin/llvm-ar18"
+      - "/usr/local/ffmpeg/bin/llvm-ar18"
+      - "/usr/lib/aarch64-linux-android/24/bin/llvm-ar18"
+      - "/usr/lib/aarch64-linux-android/24/sbin/llvm-ar18"
+      - "/usr/lib/aarch64-linux-android/24/llvm-ar18"
+    found: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/llvm-ar"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64"
+      ENV{PATH}:
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/opt/homebrew/sbin"
+        - "/opt/homebrew/bin"
+        - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin"
+        - "/opt/homebrew/opt/openssl@3/bin"
+        - "/Users/leihuanhuan/bin"
+        - "/usr/local/bin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Applications/VMware Fusion.app/Contents/Public"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
+        - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin"
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/Users/leihuanhuan/miniforge3/bin"
+        - "/Users/leihuanhuan/miniforge3/condabin"
+        - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin"
+        - "/opt/homebrew/opt/openssl@3/bin"
+        - "/Users/leihuanhuan/bin"
+        - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+        - "/Users/leihuanhuan/Library/Android/sdk/tools"
+        - "/Users/leihuanhuan/Library/Android/sdk/platform-tools"
+        - "/Users/leihuanhuan/ndk/android-ndk-r10e"
+        - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin"
+        - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin"
+        - "/opt/homebrew/Cellar/ffmpeg/bin"
+        - "/usr/local/ffmpeg/bin"
+        - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+        - "/Users/leihuanhuan/Library/Android/sdk/tools"
+        - "/Users/leihuanhuan/Library/Android/sdk/platform-tools"
+        - "/Users/leihuanhuan/ndk/android-ndk-r10e"
+        - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin"
+        - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin"
+        - "/opt/homebrew/Cellar/ffmpeg/bin"
+        - "/usr/local/ffmpeg/bin"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+      CMAKE_INSTALL_PREFIX: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/src/main/cpp/third_party/libjpeg-turbo/prebuilt/arm64-v8a"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/lib/aarch64-linux-android/24"
+      CMAKE_SYSROOT: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot"
+      CMAKE_FIND_ROOT_PATH: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Compiler/Clang-FindBinUtils.cmake:38 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:7 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_RANLIB"
+    description: "Generate index for LLVM archive"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "llvm-ranlib-18.0"
+      - "llvm-ranlib-18"
+      - "llvm-ranlib18"
+      - "llvm-ranlib"
+    candidate_directories:
+      - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/"
+      - "/Users/leihuanhuan/.rbenv/shims/"
+      - "/Users/leihuanhuan/.rbenv/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin/"
+      - "/opt/homebrew/opt/openssl@3/bin/"
+      - "/Users/leihuanhuan/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/usr/local/share/dotnet/"
+      - "/Users/leihuanhuan/.dotnet/tools/"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
+      - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin/"
+      - "/Users/leihuanhuan/miniforge3/bin/"
+      - "/Users/leihuanhuan/miniforge3/condabin/"
+      - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts/"
+      - "/Applications/Tuanjie Cowork.app/Contents/MacOS/"
+      - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin/"
+      - "/Users/leihuanhuan/Library/Android/sdk/tools/"
+      - "/Users/leihuanhuan/Library/Android/sdk/platform-tools/"
+      - "/Users/leihuanhuan/ndk/android-ndk-r10e/"
+      - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin/"
+      - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin/"
+      - "/opt/homebrew/Cellar/ffmpeg/bin/"
+      - "/usr/local/ffmpeg/bin/"
+      - "/usr/lib/aarch64-linux-android/24/bin/"
+      - "/usr/lib/aarch64-linux-android/24/sbin/"
+      - "/usr/lib/aarch64-linux-android/24/"
+    searched_directories:
+      - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/llvm-ranlib-18.0"
+      - "/Users/leihuanhuan/.rbenv/shims/llvm-ranlib-18.0"
+      - "/Users/leihuanhuan/.rbenv/bin/llvm-ranlib-18.0"
+      - "/opt/homebrew/sbin/llvm-ranlib-18.0"
+      - "/opt/homebrew/bin/llvm-ranlib-18.0"
+      - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin/llvm-ranlib-18.0"
+      - "/opt/homebrew/opt/openssl@3/bin/llvm-ranlib-18.0"
+      - "/Users/leihuanhuan/bin/llvm-ranlib-18.0"
+      - "/usr/local/bin/llvm-ranlib-18.0"
+      - "/System/Cryptexes/App/usr/bin/llvm-ranlib-18.0"
+      - "/usr/bin/llvm-ranlib-18.0"
+      - "/bin/llvm-ranlib-18.0"
+      - "/usr/sbin/llvm-ranlib-18.0"
+      - "/sbin/llvm-ranlib-18.0"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/llvm-ranlib-18.0"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/llvm-ranlib-18.0"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/llvm-ranlib-18.0"
+      - "/pkg/env/global/bin/llvm-ranlib-18.0"
+      - "/Library/Apple/usr/bin/llvm-ranlib-18.0"
+      - "/Applications/VMware Fusion.app/Contents/Public/llvm-ranlib-18.0"
+      - "/usr/local/share/dotnet/llvm-ranlib-18.0"
+      - "/Users/leihuanhuan/.dotnet/tools/llvm-ranlib-18.0"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/llvm-ranlib-18.0"
+      - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin/llvm-ranlib-18.0"
+      - "/Users/leihuanhuan/miniforge3/bin/llvm-ranlib-18.0"
+      - "/Users/leihuanhuan/miniforge3/condabin/llvm-ranlib-18.0"
+      - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts/llvm-ranlib-18.0"
+      - "/Applications/Tuanjie Cowork.app/Contents/MacOS/llvm-ranlib-18.0"
+      - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin/llvm-ranlib-18.0"
+      - "/Users/leihuanhuan/Library/Android/sdk/tools/llvm-ranlib-18.0"
+      - "/Users/leihuanhuan/Library/Android/sdk/platform-tools/llvm-ranlib-18.0"
+      - "/Users/leihuanhuan/ndk/android-ndk-r10e/llvm-ranlib-18.0"
+      - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin/llvm-ranlib-18.0"
+      - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin/llvm-ranlib-18.0"
+      - "/opt/homebrew/Cellar/ffmpeg/bin/llvm-ranlib-18.0"
+      - "/usr/local/ffmpeg/bin/llvm-ranlib-18.0"
+      - "/usr/lib/aarch64-linux-android/24/bin/llvm-ranlib-18.0"
+      - "/usr/lib/aarch64-linux-android/24/sbin/llvm-ranlib-18.0"
+      - "/usr/lib/aarch64-linux-android/24/llvm-ranlib-18.0"
+      - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/llvm-ranlib-18"
+      - "/Users/leihuanhuan/.rbenv/shims/llvm-ranlib-18"
+      - "/Users/leihuanhuan/.rbenv/bin/llvm-ranlib-18"
+      - "/opt/homebrew/sbin/llvm-ranlib-18"
+      - "/opt/homebrew/bin/llvm-ranlib-18"
+      - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin/llvm-ranlib-18"
+      - "/opt/homebrew/opt/openssl@3/bin/llvm-ranlib-18"
+      - "/Users/leihuanhuan/bin/llvm-ranlib-18"
+      - "/usr/local/bin/llvm-ranlib-18"
+      - "/System/Cryptexes/App/usr/bin/llvm-ranlib-18"
+      - "/usr/bin/llvm-ranlib-18"
+      - "/bin/llvm-ranlib-18"
+      - "/usr/sbin/llvm-ranlib-18"
+      - "/sbin/llvm-ranlib-18"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/llvm-ranlib-18"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/llvm-ranlib-18"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/llvm-ranlib-18"
+      - "/pkg/env/global/bin/llvm-ranlib-18"
+      - "/Library/Apple/usr/bin/llvm-ranlib-18"
+      - "/Applications/VMware Fusion.app/Contents/Public/llvm-ranlib-18"
+      - "/usr/local/share/dotnet/llvm-ranlib-18"
+      - "/Users/leihuanhuan/.dotnet/tools/llvm-ranlib-18"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/llvm-ranlib-18"
+      - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin/llvm-ranlib-18"
+      - "/Users/leihuanhuan/miniforge3/bin/llvm-ranlib-18"
+      - "/Users/leihuanhuan/miniforge3/condabin/llvm-ranlib-18"
+      - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts/llvm-ranlib-18"
+      - "/Applications/Tuanjie Cowork.app/Contents/MacOS/llvm-ranlib-18"
+      - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin/llvm-ranlib-18"
+      - "/Users/leihuanhuan/Library/Android/sdk/tools/llvm-ranlib-18"
+      - "/Users/leihuanhuan/Library/Android/sdk/platform-tools/llvm-ranlib-18"
+      - "/Users/leihuanhuan/ndk/android-ndk-r10e/llvm-ranlib-18"
+      - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin/llvm-ranlib-18"
+      - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin/llvm-ranlib-18"
+      - "/opt/homebrew/Cellar/ffmpeg/bin/llvm-ranlib-18"
+      - "/usr/local/ffmpeg/bin/llvm-ranlib-18"
+      - "/usr/lib/aarch64-linux-android/24/bin/llvm-ranlib-18"
+      - "/usr/lib/aarch64-linux-android/24/sbin/llvm-ranlib-18"
+      - "/usr/lib/aarch64-linux-android/24/llvm-ranlib-18"
+      - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/llvm-ranlib18"
+      - "/Users/leihuanhuan/.rbenv/shims/llvm-ranlib18"
+      - "/Users/leihuanhuan/.rbenv/bin/llvm-ranlib18"
+      - "/opt/homebrew/sbin/llvm-ranlib18"
+      - "/opt/homebrew/bin/llvm-ranlib18"
+      - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin/llvm-ranlib18"
+      - "/opt/homebrew/opt/openssl@3/bin/llvm-ranlib18"
+      - "/Users/leihuanhuan/bin/llvm-ranlib18"
+      - "/usr/local/bin/llvm-ranlib18"
+      - "/System/Cryptexes/App/usr/bin/llvm-ranlib18"
+      - "/usr/bin/llvm-ranlib18"
+      - "/bin/llvm-ranlib18"
+      - "/usr/sbin/llvm-ranlib18"
+      - "/sbin/llvm-ranlib18"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/llvm-ranlib18"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/llvm-ranlib18"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/llvm-ranlib18"
+      - "/pkg/env/global/bin/llvm-ranlib18"
+      - "/Library/Apple/usr/bin/llvm-ranlib18"
+      - "/Applications/VMware Fusion.app/Contents/Public/llvm-ranlib18"
+      - "/usr/local/share/dotnet/llvm-ranlib18"
+      - "/Users/leihuanhuan/.dotnet/tools/llvm-ranlib18"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/llvm-ranlib18"
+      - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin/llvm-ranlib18"
+      - "/Users/leihuanhuan/miniforge3/bin/llvm-ranlib18"
+      - "/Users/leihuanhuan/miniforge3/condabin/llvm-ranlib18"
+      - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts/llvm-ranlib18"
+      - "/Applications/Tuanjie Cowork.app/Contents/MacOS/llvm-ranlib18"
+      - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin/llvm-ranlib18"
+      - "/Users/leihuanhuan/Library/Android/sdk/tools/llvm-ranlib18"
+      - "/Users/leihuanhuan/Library/Android/sdk/platform-tools/llvm-ranlib18"
+      - "/Users/leihuanhuan/ndk/android-ndk-r10e/llvm-ranlib18"
+      - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin/llvm-ranlib18"
+      - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin/llvm-ranlib18"
+      - "/opt/homebrew/Cellar/ffmpeg/bin/llvm-ranlib18"
+      - "/usr/local/ffmpeg/bin/llvm-ranlib18"
+      - "/usr/lib/aarch64-linux-android/24/bin/llvm-ranlib18"
+      - "/usr/lib/aarch64-linux-android/24/sbin/llvm-ranlib18"
+      - "/usr/lib/aarch64-linux-android/24/llvm-ranlib18"
+    found: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/llvm-ranlib"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64"
+      ENV{PATH}:
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/opt/homebrew/sbin"
+        - "/opt/homebrew/bin"
+        - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin"
+        - "/opt/homebrew/opt/openssl@3/bin"
+        - "/Users/leihuanhuan/bin"
+        - "/usr/local/bin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Applications/VMware Fusion.app/Contents/Public"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
+        - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin"
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/Users/leihuanhuan/miniforge3/bin"
+        - "/Users/leihuanhuan/miniforge3/condabin"
+        - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin"
+        - "/opt/homebrew/opt/openssl@3/bin"
+        - "/Users/leihuanhuan/bin"
+        - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+        - "/Users/leihuanhuan/Library/Android/sdk/tools"
+        - "/Users/leihuanhuan/Library/Android/sdk/platform-tools"
+        - "/Users/leihuanhuan/ndk/android-ndk-r10e"
+        - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin"
+        - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin"
+        - "/opt/homebrew/Cellar/ffmpeg/bin"
+        - "/usr/local/ffmpeg/bin"
+        - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+        - "/Users/leihuanhuan/Library/Android/sdk/tools"
+        - "/Users/leihuanhuan/Library/Android/sdk/platform-tools"
+        - "/Users/leihuanhuan/ndk/android-ndk-r10e"
+        - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin"
+        - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin"
+        - "/opt/homebrew/Cellar/ffmpeg/bin"
+        - "/usr/local/ffmpeg/bin"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+      CMAKE_INSTALL_PREFIX: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/src/main/cpp/third_party/libjpeg-turbo/prebuilt/arm64-v8a"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/lib/aarch64-linux-android/24"
+      CMAKE_SYSROOT: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot"
+      CMAKE_FIND_ROOT_PATH: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Compiler/Clang-FindBinUtils.cmake:50 (find_program)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:7 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_CLANG_SCAN_DEPS"
+    description: "`clang-scan-deps` dependency scanner"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "clang-scan-deps-18.0"
+      - "clang-scan-deps-18"
+      - "clang-scan-deps18"
+      - "clang-scan-deps"
+    candidate_directories:
+      - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/"
+      - "/Users/leihuanhuan/.rbenv/shims/"
+      - "/Users/leihuanhuan/.rbenv/bin/"
+      - "/opt/homebrew/sbin/"
+      - "/opt/homebrew/bin/"
+      - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin/"
+      - "/opt/homebrew/opt/openssl@3/bin/"
+      - "/Users/leihuanhuan/bin/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/pkg/env/global/bin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Applications/VMware Fusion.app/Contents/Public/"
+      - "/usr/local/share/dotnet/"
+      - "/Users/leihuanhuan/.dotnet/tools/"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
+      - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin/"
+      - "/Users/leihuanhuan/miniforge3/bin/"
+      - "/Users/leihuanhuan/miniforge3/condabin/"
+      - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts/"
+      - "/Applications/Tuanjie Cowork.app/Contents/MacOS/"
+      - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin/"
+      - "/Users/leihuanhuan/Library/Android/sdk/tools/"
+      - "/Users/leihuanhuan/Library/Android/sdk/platform-tools/"
+      - "/Users/leihuanhuan/ndk/android-ndk-r10e/"
+      - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin/"
+      - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin/"
+      - "/opt/homebrew/Cellar/ffmpeg/bin/"
+      - "/usr/local/ffmpeg/bin/"
+      - "/usr/lib/aarch64-linux-android/24/bin/"
+      - "/usr/lib/aarch64-linux-android/24/sbin/"
+      - "/usr/lib/aarch64-linux-android/24/"
+    searched_directories:
+      - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang-scan-deps-18.0"
+      - "/Users/leihuanhuan/.rbenv/shims/clang-scan-deps-18.0"
+      - "/Users/leihuanhuan/.rbenv/bin/clang-scan-deps-18.0"
+      - "/opt/homebrew/sbin/clang-scan-deps-18.0"
+      - "/opt/homebrew/bin/clang-scan-deps-18.0"
+      - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin/clang-scan-deps-18.0"
+      - "/opt/homebrew/opt/openssl@3/bin/clang-scan-deps-18.0"
+      - "/Users/leihuanhuan/bin/clang-scan-deps-18.0"
+      - "/usr/local/bin/clang-scan-deps-18.0"
+      - "/System/Cryptexes/App/usr/bin/clang-scan-deps-18.0"
+      - "/usr/bin/clang-scan-deps-18.0"
+      - "/bin/clang-scan-deps-18.0"
+      - "/usr/sbin/clang-scan-deps-18.0"
+      - "/sbin/clang-scan-deps-18.0"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/clang-scan-deps-18.0"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/clang-scan-deps-18.0"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/clang-scan-deps-18.0"
+      - "/pkg/env/global/bin/clang-scan-deps-18.0"
+      - "/Library/Apple/usr/bin/clang-scan-deps-18.0"
+      - "/Applications/VMware Fusion.app/Contents/Public/clang-scan-deps-18.0"
+      - "/usr/local/share/dotnet/clang-scan-deps-18.0"
+      - "/Users/leihuanhuan/.dotnet/tools/clang-scan-deps-18.0"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/clang-scan-deps-18.0"
+      - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin/clang-scan-deps-18.0"
+      - "/Users/leihuanhuan/miniforge3/bin/clang-scan-deps-18.0"
+      - "/Users/leihuanhuan/miniforge3/condabin/clang-scan-deps-18.0"
+      - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts/clang-scan-deps-18.0"
+      - "/Applications/Tuanjie Cowork.app/Contents/MacOS/clang-scan-deps-18.0"
+      - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin/clang-scan-deps-18.0"
+      - "/Users/leihuanhuan/Library/Android/sdk/tools/clang-scan-deps-18.0"
+      - "/Users/leihuanhuan/Library/Android/sdk/platform-tools/clang-scan-deps-18.0"
+      - "/Users/leihuanhuan/ndk/android-ndk-r10e/clang-scan-deps-18.0"
+      - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin/clang-scan-deps-18.0"
+      - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin/clang-scan-deps-18.0"
+      - "/opt/homebrew/Cellar/ffmpeg/bin/clang-scan-deps-18.0"
+      - "/usr/local/ffmpeg/bin/clang-scan-deps-18.0"
+      - "/usr/lib/aarch64-linux-android/24/bin/clang-scan-deps-18.0"
+      - "/usr/lib/aarch64-linux-android/24/sbin/clang-scan-deps-18.0"
+      - "/usr/lib/aarch64-linux-android/24/clang-scan-deps-18.0"
+      - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang-scan-deps-18"
+      - "/Users/leihuanhuan/.rbenv/shims/clang-scan-deps-18"
+      - "/Users/leihuanhuan/.rbenv/bin/clang-scan-deps-18"
+      - "/opt/homebrew/sbin/clang-scan-deps-18"
+      - "/opt/homebrew/bin/clang-scan-deps-18"
+      - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin/clang-scan-deps-18"
+      - "/opt/homebrew/opt/openssl@3/bin/clang-scan-deps-18"
+      - "/Users/leihuanhuan/bin/clang-scan-deps-18"
+      - "/usr/local/bin/clang-scan-deps-18"
+      - "/System/Cryptexes/App/usr/bin/clang-scan-deps-18"
+      - "/usr/bin/clang-scan-deps-18"
+      - "/bin/clang-scan-deps-18"
+      - "/usr/sbin/clang-scan-deps-18"
+      - "/sbin/clang-scan-deps-18"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/clang-scan-deps-18"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/clang-scan-deps-18"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/clang-scan-deps-18"
+      - "/pkg/env/global/bin/clang-scan-deps-18"
+      - "/Library/Apple/usr/bin/clang-scan-deps-18"
+      - "/Applications/VMware Fusion.app/Contents/Public/clang-scan-deps-18"
+      - "/usr/local/share/dotnet/clang-scan-deps-18"
+      - "/Users/leihuanhuan/.dotnet/tools/clang-scan-deps-18"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/clang-scan-deps-18"
+      - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin/clang-scan-deps-18"
+      - "/Users/leihuanhuan/miniforge3/bin/clang-scan-deps-18"
+      - "/Users/leihuanhuan/miniforge3/condabin/clang-scan-deps-18"
+      - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts/clang-scan-deps-18"
+      - "/Applications/Tuanjie Cowork.app/Contents/MacOS/clang-scan-deps-18"
+      - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin/clang-scan-deps-18"
+      - "/Users/leihuanhuan/Library/Android/sdk/tools/clang-scan-deps-18"
+      - "/Users/leihuanhuan/Library/Android/sdk/platform-tools/clang-scan-deps-18"
+      - "/Users/leihuanhuan/ndk/android-ndk-r10e/clang-scan-deps-18"
+      - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin/clang-scan-deps-18"
+      - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin/clang-scan-deps-18"
+      - "/opt/homebrew/Cellar/ffmpeg/bin/clang-scan-deps-18"
+      - "/usr/local/ffmpeg/bin/clang-scan-deps-18"
+      - "/usr/lib/aarch64-linux-android/24/bin/clang-scan-deps-18"
+      - "/usr/lib/aarch64-linux-android/24/sbin/clang-scan-deps-18"
+      - "/usr/lib/aarch64-linux-android/24/clang-scan-deps-18"
+      - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang-scan-deps18"
+      - "/Users/leihuanhuan/.rbenv/shims/clang-scan-deps18"
+      - "/Users/leihuanhuan/.rbenv/bin/clang-scan-deps18"
+      - "/opt/homebrew/sbin/clang-scan-deps18"
+      - "/opt/homebrew/bin/clang-scan-deps18"
+      - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin/clang-scan-deps18"
+      - "/opt/homebrew/opt/openssl@3/bin/clang-scan-deps18"
+      - "/Users/leihuanhuan/bin/clang-scan-deps18"
+      - "/usr/local/bin/clang-scan-deps18"
+      - "/System/Cryptexes/App/usr/bin/clang-scan-deps18"
+      - "/usr/bin/clang-scan-deps18"
+      - "/bin/clang-scan-deps18"
+      - "/usr/sbin/clang-scan-deps18"
+      - "/sbin/clang-scan-deps18"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/clang-scan-deps18"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/clang-scan-deps18"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/clang-scan-deps18"
+      - "/pkg/env/global/bin/clang-scan-deps18"
+      - "/Library/Apple/usr/bin/clang-scan-deps18"
+      - "/Applications/VMware Fusion.app/Contents/Public/clang-scan-deps18"
+      - "/usr/local/share/dotnet/clang-scan-deps18"
+      - "/Users/leihuanhuan/.dotnet/tools/clang-scan-deps18"
+      - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/clang-scan-deps18"
+      - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin/clang-scan-deps18"
+      - "/Users/leihuanhuan/miniforge3/bin/clang-scan-deps18"
+      - "/Users/leihuanhuan/miniforge3/condabin/clang-scan-deps18"
+      - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts/clang-scan-deps18"
+      - "/Applications/Tuanjie Cowork.app/Contents/MacOS/clang-scan-deps18"
+      - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin/clang-scan-deps18"
+      - "/Users/leihuanhuan/Library/Android/sdk/tools/clang-scan-deps18"
+      - "/Users/leihuanhuan/Library/Android/sdk/platform-tools/clang-scan-deps18"
+      - "/Users/leihuanhuan/ndk/android-ndk-r10e/clang-scan-deps18"
+      - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin/clang-scan-deps18"
+      - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin/clang-scan-deps18"
+      - "/opt/homebrew/Cellar/ffmpeg/bin/clang-scan-deps18"
+      - "/usr/local/ffmpeg/bin/clang-scan-deps18"
+      - "/usr/lib/aarch64-linux-android/24/bin/clang-scan-deps18"
+      - "/usr/lib/aarch64-linux-android/24/sbin/clang-scan-deps18"
+      - "/usr/lib/aarch64-linux-android/24/clang-scan-deps18"
+    found: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang-scan-deps"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64"
+      ENV{PATH}:
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/opt/homebrew/sbin"
+        - "/opt/homebrew/bin"
+        - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin"
+        - "/opt/homebrew/opt/openssl@3/bin"
+        - "/Users/leihuanhuan/bin"
+        - "/usr/local/bin"
+        - "/opt/homebrew/bin"
+        - "/opt/homebrew/sbin"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/pkg/env/global/bin"
+        - "/Library/Apple/usr/bin"
+        - "/Applications/VMware Fusion.app/Contents/Public"
+        - "/usr/local/share/dotnet"
+        - "~/.dotnet/tools"
+        - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
+        - "/Applications/Cursor.app/Contents/Resources/app/node_modules/@vscode/ripgrep/bin"
+        - "/Users/leihuanhuan/.rbenv/shims"
+        - "/Users/leihuanhuan/.rbenv/bin"
+        - "/Users/leihuanhuan/miniforge3/bin"
+        - "/Users/leihuanhuan/miniforge3/condabin"
+        - "/Users/leihuanhuan/Library/Java/JavaVirtualMachines/jbr-17.0.9/Contents/Home/bin"
+        - "/opt/homebrew/opt/openssl@3/bin"
+        - "/Users/leihuanhuan/bin"
+        - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+        - "/Users/leihuanhuan/Library/Android/sdk/tools"
+        - "/Users/leihuanhuan/Library/Android/sdk/platform-tools"
+        - "/Users/leihuanhuan/ndk/android-ndk-r10e"
+        - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin"
+        - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin"
+        - "/opt/homebrew/Cellar/ffmpeg/bin"
+        - "/usr/local/ffmpeg/bin"
+        - "/Users/leihuanhuan/Library/Application Support/JetBrains/Toolbox/scripts"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+        - "/Users/leihuanhuan/Library/Android/sdk/tools"
+        - "/Users/leihuanhuan/Library/Android/sdk/platform-tools"
+        - "/Users/leihuanhuan/ndk/android-ndk-r10e"
+        - "/Users/leihuanhuan/Android/standalone-toolchains/android-toolchain-arm/bin"
+        - "/Users/leihuanhuan/Library/Android/flutter2/flutter/bin"
+        - "/opt/homebrew/Cellar/ffmpeg/bin"
+        - "/usr/local/ffmpeg/bin"
+        - "/Applications/Tuanjie Cowork.app/Contents/MacOS"
+        - "/Users/leihuanhuan/Library/Application Support/Tuanjie Cowork/bin"
+      CMAKE_INSTALL_PREFIX: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/src/main/cpp/third_party/libjpeg-turbo/prebuilt/arm64-v8a"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/lib/aarch64-linux-android/24"
+      CMAKE_SYSROOT: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot"
+      CMAKE_FIND_ROOT_PATH: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:7 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-c2dwxH"
+      binary: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-c2dwxH"
+    cmakeVariables:
+      ANDROID_ABI: "arm64-v8a"
+      ANDROID_ARM_MODE: "thumb"
+      ANDROID_PIE: "TRUE"
+      ANDROID_PLATFORM: "android-24"
+      ANDROID_STL: "c++_static"
+      ANDROID_TOOLCHAIN: "clang"
+      CMAKE_CXX_COMPILER_TARGET: "aarch64-none-linux-android24"
+      CMAKE_C_COMPILER_TARGET: "aarch64-none-linux-android24"
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat "
+      CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
+      CMAKE_EXE_LINKER_FLAGS: "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
+      CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
+      CMAKE_SYSROOT: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-c2dwxH'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_51b05/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_51b05.dir/build.make CMakeFiles/cmTC_51b05.dir/build
+        Building C object CMakeFiles/cmTC_51b05.dir/CMakeCCompilerABI.c.o
+        /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang --target=aarch64-none-linux-android24 --sysroot=/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat   -fPIE   -v -MD -MT CMakeFiles/cmTC_51b05.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_51b05.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_51b05.dir/CMakeCCompilerABI.c.o -c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c
+        Android (12027248, +pgo, -bolt, +lto, -mlgo, based on r522817) clang version 18.0.1 (https://android.googlesource.com/toolchain/llvm-project d8003a456d14a3deb8054cdaa529ffbf02d9b262)
+        Target: aarch64-none-linux-android24
+        Thread model: posix
+        InstalledDir: /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin
+         (in-process)
+         "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang" -cc1 -triple aarch64-none-linux-android24 -emit-obj -mrelax-all -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=non-leaf -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -target-cpu generic -target-feature +neon -target-feature +v8a -target-feature +fix-cortex-a53-835769 -target-abi aapcs -debug-info-kind=constructor -dwarf-version=4 -debugger-tuning=gdb "-fdebug-compilation-dir=/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-c2dwxH" -v -ffunction-sections -fdata-sections "-fcoverage-compilation-dir=/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-c2dwxH" -resource-dir /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/lib/clang/18 -dependency-file CMakeFiles/cmTC_51b05.dir/CMakeCCompilerABI.c.o.d -MT CMakeFiles/cmTC_51b05.dir/CMakeCCompilerABI.c.o -sys-header-deps -D ANDROID -D _FORTIFY_SOURCE=2 -isysroot /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -internal-isystem /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/lib/clang/18/include -internal-isystem /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/local/include -internal-externc-isystem /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/aarch64-linux-android -internal-externc-isystem /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/include -internal-externc-isystem /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include -Wformat -ferror-limit 19 -femulated-tls -stack-protector 2 -fno-signed-char -fgnuc-version=4.2.1 -target-feature +outline-atomics -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_51b05.dir/CMakeCCompilerABI.c.o -x c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c
+        clang -cc1 version 18.0.1 based upon LLVM 18.0.1 default target x86_64-apple-darwin25.5.0
+        ignoring nonexistent directory "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/local/include"
+        ignoring nonexistent directory "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/lib/clang/18/include
+         /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/aarch64-linux-android
+         /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include
+        End of search list.
+        Linking C executable cmTC_51b05
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_51b05.dir/link.txt --verbose=1
+        Android (12027248, +pgo, -bolt, +lto, -mlgo, based on r522817) clang version 18.0.1 (https://android.googlesource.com/toolchain/llvm-project d8003a456d14a3deb8054cdaa529ffbf02d9b262)
+        Target: aarch64-none-linux-android24
+        Thread model: posix
+        InstalledDir: /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin
+         "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/ld.lld" --sysroot=/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -EL --fix-cortex-a53-843419 -z now -z relro -z max-page-size=4096 --hash-style=gnu --eh-frame-hdr -m aarch64linux -pie -dynamic-linker /system/bin/linker64 -o cmTC_51b05 /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/lib/aarch64-linux-android/24/crtbegin_dynamic.o -L/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/lib/clang/18/lib/linux/aarch64 -L/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/lib/aarch64-linux-android/24 -L/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/lib/aarch64-linux-android -L/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/lib --build-id=sha1 --no-rosegment --no-undefined-version --fatal-warnings --no-undefined CMakeFiles/cmTC_51b05.dir/CMakeCCompilerABI.c.o /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/lib/clang/18/lib/linux/libclang_rt.builtins-aarch64-android.a -l:libunwind.a -ldl -lc /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/lib/clang/18/lib/linux/libclang_rt.builtins-aarch64-android.a -l:libunwind.a -ldl /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/lib/aarch64-linux-android/24/crtend_android.o
+        /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang --target=aarch64-none-linux-android24 --sysroot=/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat   -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments   -v CMakeFiles/cmTC_51b05.dir/CMakeCCompilerABI.c.o -o cmTC_51b05
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:217 (message)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:7 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/lib/clang/18/include]
+          add: [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/aarch64-linux-android]
+          add: [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include]
+        end of search list found
+        collapse include dir [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/lib/clang/18/include] ==> [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/lib/clang/18/include]
+        collapse include dir [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/aarch64-linux-android] ==> [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/aarch64-linux-android]
+        collapse include dir [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include] ==> [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include]
+        implicit include dirs: [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/lib/clang/18/include;/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/aarch64-linux-android;/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:7 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+        ignore line: [Change Dir: '/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-c2dwxH']
+        ignore line: []
+        ignore line: [Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_51b05/fast]
+        ignore line: [/Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_51b05.dir/build.make CMakeFiles/cmTC_51b05.dir/build]
+        ignore line: [Building C object CMakeFiles/cmTC_51b05.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang --target=aarch64-none-linux-android24 --sysroot=/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat   -fPIE   -v -MD -MT CMakeFiles/cmTC_51b05.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_51b05.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_51b05.dir/CMakeCCompilerABI.c.o -c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c]
+        ignore line: [Android (12027248  +pgo  -bolt  +lto  -mlgo  based on r522817) clang version 18.0.1 (https://android.googlesource.com/toolchain/llvm-project d8003a456d14a3deb8054cdaa529ffbf02d9b262)]
+        ignore line: [Target: aarch64-none-linux-android24]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin]
+        ignore line: [ (in-process)]
+        ignore line: [ "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang" -cc1 -triple aarch64-none-linux-android24 -emit-obj -mrelax-all -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=non-leaf -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -target-cpu generic -target-feature +neon -target-feature +v8a -target-feature +fix-cortex-a53-835769 -target-abi aapcs -debug-info-kind=constructor -dwarf-version=4 -debugger-tuning=gdb "-fdebug-compilation-dir=/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-c2dwxH" -v -ffunction-sections -fdata-sections "-fcoverage-compilation-dir=/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-c2dwxH" -resource-dir /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/lib/clang/18 -dependency-file CMakeFiles/cmTC_51b05.dir/CMakeCCompilerABI.c.o.d -MT CMakeFiles/cmTC_51b05.dir/CMakeCCompilerABI.c.o -sys-header-deps -D ANDROID -D _FORTIFY_SOURCE=2 -isysroot /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -internal-isystem /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/lib/clang/18/include -internal-isystem /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/local/include -internal-externc-isystem /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/aarch64-linux-android -internal-externc-isystem /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/include -internal-externc-isystem /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include -Wformat -ferror-limit 19 -femulated-tls -stack-protector 2 -fno-signed-char -fgnuc-version=4.2.1 -target-feature +outline-atomics -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_51b05.dir/CMakeCCompilerABI.c.o -x c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c]
+        ignore line: [clang -cc1 version 18.0.1 based upon LLVM 18.0.1 default target x86_64-apple-darwin25.5.0]
+        ignore line: [ignoring nonexistent directory "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/local/include"]
+        ignore line: [ignoring nonexistent directory "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/lib/clang/18/include]
+        ignore line: [ /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/aarch64-linux-android]
+        ignore line: [ /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Linking C executable cmTC_51b05]
+        ignore line: [/opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_51b05.dir/link.txt --verbose=1]
+        ignore line: [Android (12027248  +pgo  -bolt  +lto  -mlgo  based on r522817) clang version 18.0.1 (https://android.googlesource.com/toolchain/llvm-project d8003a456d14a3deb8054cdaa529ffbf02d9b262)]
+        ignore line: [Target: aarch64-none-linux-android24]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin]
+        link line: [ "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/ld.lld" --sysroot=/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -EL --fix-cortex-a53-843419 -z now -z relro -z max-page-size=4096 --hash-style=gnu --eh-frame-hdr -m aarch64linux -pie -dynamic-linker /system/bin/linker64 -o cmTC_51b05 /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/lib/aarch64-linux-android/24/crtbegin_dynamic.o -L/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/lib/clang/18/lib/linux/aarch64 -L/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/lib/aarch64-linux-android/24 -L/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/lib/aarch64-linux-android -L/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/lib --build-id=sha1 --no-rosegment --no-undefined-version --fatal-warnings --no-undefined CMakeFiles/cmTC_51b05.dir/CMakeCCompilerABI.c.o /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/lib/clang/18/lib/linux/libclang_rt.builtins-aarch64-android.a -l:libunwind.a -ldl -lc /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/lib/clang/18/lib/linux/libclang_rt.builtins-aarch64-android.a -l:libunwind.a -ldl /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/lib/aarch64-linux-android/24/crtend_android.o]
+          arg [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/ld.lld] ==> ignore
+          arg [--sysroot=/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot] ==> ignore
+          arg [-EL] ==> ignore
+          arg [--fix-cortex-a53-843419] ==> ignore
+          arg [-znow] ==> ignore
+          arg [-zrelro] ==> ignore
+          arg [-zmax-page-size=4096] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [aarch64linux] ==> ignore
+          arg [-pie] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/system/bin/linker64] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_51b05] ==> ignore
+          arg [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/lib/aarch64-linux-android/24/crtbegin_dynamic.o] ==> obj [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/lib/aarch64-linux-android/24/crtbegin_dynamic.o]
+          arg [-L/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/lib/clang/18/lib/linux/aarch64] ==> dir [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/lib/clang/18/lib/linux/aarch64]
+          arg [-L/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/lib/aarch64-linux-android/24] ==> dir [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/lib/aarch64-linux-android/24]
+          arg [-L/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/lib/aarch64-linux-android] ==> dir [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/lib/aarch64-linux-android]
+          arg [-L/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/lib] ==> dir [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/lib]
+          arg [--build-id=sha1] ==> ignore
+          arg [--no-rosegment] ==> ignore
+          arg [--no-undefined-version] ==> ignore
+          arg [--fatal-warnings] ==> ignore
+          arg [--no-undefined] ==> ignore
+          arg [CMakeFiles/cmTC_51b05.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/lib/clang/18/lib/linux/libclang_rt.builtins-aarch64-android.a] ==> lib [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/lib/clang/18/lib/linux/libclang_rt.builtins-aarch64-android.a]
+          arg [-l:libunwind.a] ==> lib [-l:libunwind.a]
+          arg [-ldl] ==> lib [dl]
+          arg [-lc] ==> lib [c]
+          arg [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/lib/clang/18/lib/linux/libclang_rt.builtins-aarch64-android.a] ==> lib [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/lib/clang/18/lib/linux/libclang_rt.builtins-aarch64-android.a]
+          arg [-l:libunwind.a] ==> lib [-l:libunwind.a]
+          arg [-ldl] ==> lib [dl]
+          arg [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/lib/aarch64-linux-android/24/crtend_android.o] ==> obj [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/lib/aarch64-linux-android/24/crtend_android.o]
+        linker tool for 'C': /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/ld.lld
+        remove lib [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/lib/clang/18/lib/linux/libclang_rt.builtins-aarch64-android.a]
+        remove lib [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/lib/clang/18/lib/linux/libclang_rt.builtins-aarch64-android.a]
+        collapse library dir [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/lib/clang/18/lib/linux/aarch64] ==> [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/lib/clang/18/lib/linux/aarch64]
+        collapse library dir [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/lib/aarch64-linux-android/24] ==> [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/lib/aarch64-linux-android/24]
+        collapse library dir [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/lib/aarch64-linux-android] ==> [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/lib/aarch64-linux-android]
+        collapse library dir [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/lib] ==> [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/lib]
+        implicit libs: [-l:libunwind.a;dl;c;-l:libunwind.a;dl]
+        implicit objs: [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/lib/aarch64-linux-android/24/crtbegin_dynamic.o;/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/lib/aarch64-linux-android/24/crtend_android.o]
+        implicit dirs: [/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/lib/clang/18/lib/linux/aarch64;/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/lib/aarch64-linux-android/24;/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/lib/aarch64-linux-android;/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "/opt/homebrew/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:7 (project)"
+    message: |
+      Running the C compiler's linker: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/ld.lld" "-v"
+      LLD 18.0.1 (compatible with GNU linkers)
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/CheckTypeSize.cmake:462 (check_include_file)"
+      - "CMakeLists.txt:454 (check_type_size)"
+    checks:
+      - "Looking for sys/types.h"
+    directories:
+      source: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-ZEku7X"
+      binary: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-ZEku7X"
+    cmakeVariables:
+      ANDROID_ABI: "arm64-v8a"
+      ANDROID_ARM_MODE: "thumb"
+      ANDROID_PIE: "TRUE"
+      ANDROID_PLATFORM: "android-24"
+      ANDROID_STL: "c++_static"
+      ANDROID_TOOLCHAIN: "clang"
+      CMAKE_CXX_COMPILER_TARGET: "aarch64-none-linux-android24"
+      CMAKE_C_COMPILER_TARGET: "aarch64-none-linux-android24"
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security "
+      CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
+      CMAKE_EXE_LINKER_FLAGS: "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
+      CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
+      CMAKE_SYSROOT: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot"
+    buildResult:
+      variable: "HAVE_SYS_TYPES_H"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-ZEku7X'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_fe800/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_fe800.dir/build.make CMakeFiles/cmTC_fe800.dir/build
+        Building C object CMakeFiles/cmTC_fe800.dir/CheckIncludeFile.c.o
+        /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang --target=aarch64-none-linux-android24 --sysroot=/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fPIE -MD -MT CMakeFiles/cmTC_fe800.dir/CheckIncludeFile.c.o -MF CMakeFiles/cmTC_fe800.dir/CheckIncludeFile.c.o.d -o CMakeFiles/cmTC_fe800.dir/CheckIncludeFile.c.o -c "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-ZEku7X/CheckIncludeFile.c"
+        Linking C executable cmTC_fe800
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_fe800.dir/link.txt --verbose=1
+        /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang --target=aarch64-none-linux-android24 --sysroot=/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_fe800.dir/CheckIncludeFile.c.o -o cmTC_fe800  -latomic -lm
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/CheckTypeSize.cmake:463 (check_include_file)"
+      - "CMakeLists.txt:454 (check_type_size)"
+    checks:
+      - "Looking for stdint.h"
+    directories:
+      source: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-ZpD4NS"
+      binary: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-ZpD4NS"
+    cmakeVariables:
+      ANDROID_ABI: "arm64-v8a"
+      ANDROID_ARM_MODE: "thumb"
+      ANDROID_PIE: "TRUE"
+      ANDROID_PLATFORM: "android-24"
+      ANDROID_STL: "c++_static"
+      ANDROID_TOOLCHAIN: "clang"
+      CMAKE_CXX_COMPILER_TARGET: "aarch64-none-linux-android24"
+      CMAKE_C_COMPILER_TARGET: "aarch64-none-linux-android24"
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security "
+      CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
+      CMAKE_EXE_LINKER_FLAGS: "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
+      CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
+      CMAKE_SYSROOT: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot"
+    buildResult:
+      variable: "HAVE_STDINT_H"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-ZpD4NS'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_9310a/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_9310a.dir/build.make CMakeFiles/cmTC_9310a.dir/build
+        Building C object CMakeFiles/cmTC_9310a.dir/CheckIncludeFile.c.o
+        /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang --target=aarch64-none-linux-android24 --sysroot=/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fPIE -MD -MT CMakeFiles/cmTC_9310a.dir/CheckIncludeFile.c.o -MF CMakeFiles/cmTC_9310a.dir/CheckIncludeFile.c.o.d -o CMakeFiles/cmTC_9310a.dir/CheckIncludeFile.c.o -c "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-ZpD4NS/CheckIncludeFile.c"
+        Linking C executable cmTC_9310a
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_9310a.dir/link.txt --verbose=1
+        /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang --target=aarch64-none-linux-android24 --sysroot=/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_9310a.dir/CheckIncludeFile.c.o -o cmTC_9310a  -latomic -lm
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/CheckTypeSize.cmake:464 (check_include_file)"
+      - "CMakeLists.txt:454 (check_type_size)"
+    checks:
+      - "Looking for stddef.h"
+    directories:
+      source: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-6Tvp57"
+      binary: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-6Tvp57"
+    cmakeVariables:
+      ANDROID_ABI: "arm64-v8a"
+      ANDROID_ARM_MODE: "thumb"
+      ANDROID_PIE: "TRUE"
+      ANDROID_PLATFORM: "android-24"
+      ANDROID_STL: "c++_static"
+      ANDROID_TOOLCHAIN: "clang"
+      CMAKE_CXX_COMPILER_TARGET: "aarch64-none-linux-android24"
+      CMAKE_C_COMPILER_TARGET: "aarch64-none-linux-android24"
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security "
+      CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
+      CMAKE_EXE_LINKER_FLAGS: "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
+      CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
+      CMAKE_SYSROOT: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot"
+    buildResult:
+      variable: "HAVE_STDDEF_H"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-6Tvp57'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_46117/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_46117.dir/build.make CMakeFiles/cmTC_46117.dir/build
+        Building C object CMakeFiles/cmTC_46117.dir/CheckIncludeFile.c.o
+        /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang --target=aarch64-none-linux-android24 --sysroot=/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fPIE -MD -MT CMakeFiles/cmTC_46117.dir/CheckIncludeFile.c.o -MF CMakeFiles/cmTC_46117.dir/CheckIncludeFile.c.o.d -o CMakeFiles/cmTC_46117.dir/CheckIncludeFile.c.o -c "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-6Tvp57/CheckIncludeFile.c"
+        Linking C executable cmTC_46117
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_46117.dir/link.txt --verbose=1
+        /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang --target=aarch64-none-linux-android24 --sysroot=/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_46117.dir/CheckIncludeFile.c.o -o cmTC_46117  -latomic -lm
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CheckTypeSize.cmake:348 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/CheckTypeSize.cmake:481 (__check_type_size_impl)"
+      - "CMakeLists.txt:454 (check_type_size)"
+    checks:
+      - "Check size of size_t"
+    directories:
+      source: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-OohyDl"
+      binary: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-OohyDl"
+    cmakeVariables:
+      ANDROID_ABI: "arm64-v8a"
+      ANDROID_ARM_MODE: "thumb"
+      ANDROID_PIE: "TRUE"
+      ANDROID_PLATFORM: "android-24"
+      ANDROID_STL: "c++_static"
+      ANDROID_TOOLCHAIN: "clang"
+      CMAKE_CXX_COMPILER_TARGET: "aarch64-none-linux-android24"
+      CMAKE_C_COMPILER_TARGET: "aarch64-none-linux-android24"
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security "
+      CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
+      CMAKE_EXE_LINKER_FLAGS: "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
+      CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
+      CMAKE_SYSROOT: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot"
+    buildResult:
+      variable: "HAVE_SIZE_T"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-OohyDl'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_5760a/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_5760a.dir/build.make CMakeFiles/cmTC_5760a.dir/build
+        Building C object CMakeFiles/cmTC_5760a.dir/SIZE_T.c.o
+        /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang --target=aarch64-none-linux-android24 --sysroot=/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fPIE -MD -MT CMakeFiles/cmTC_5760a.dir/SIZE_T.c.o -MF CMakeFiles/cmTC_5760a.dir/SIZE_T.c.o.d -o CMakeFiles/cmTC_5760a.dir/SIZE_T.c.o -c "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-OohyDl/SIZE_T.c"
+        Linking C executable cmTC_5760a
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5760a.dir/link.txt --verbose=1
+        /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang --target=aarch64-none-linux-android24 --sysroot=/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_5760a.dir/SIZE_T.c.o -o cmTC_5760a  -latomic -lm
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/CheckTypeSize.cmake:348 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/CheckTypeSize.cmake:481 (__check_type_size_impl)"
+      - "CMakeLists.txt:455 (check_type_size)"
+    checks:
+      - "Check size of unsigned long"
+    directories:
+      source: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-z6R0cc"
+      binary: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-z6R0cc"
+    cmakeVariables:
+      ANDROID_ABI: "arm64-v8a"
+      ANDROID_ARM_MODE: "thumb"
+      ANDROID_PIE: "TRUE"
+      ANDROID_PLATFORM: "android-24"
+      ANDROID_STL: "c++_static"
+      ANDROID_TOOLCHAIN: "clang"
+      CMAKE_CXX_COMPILER_TARGET: "aarch64-none-linux-android24"
+      CMAKE_C_COMPILER_TARGET: "aarch64-none-linux-android24"
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security "
+      CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
+      CMAKE_EXE_LINKER_FLAGS: "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
+      CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
+      CMAKE_SYSROOT: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot"
+    buildResult:
+      variable: "HAVE_UNSIGNED_LONG"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-z6R0cc'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_99d48/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_99d48.dir/build.make CMakeFiles/cmTC_99d48.dir/build
+        Building C object CMakeFiles/cmTC_99d48.dir/UNSIGNED_LONG.c.o
+        /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang --target=aarch64-none-linux-android24 --sysroot=/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fPIE -MD -MT CMakeFiles/cmTC_99d48.dir/UNSIGNED_LONG.c.o -MF CMakeFiles/cmTC_99d48.dir/UNSIGNED_LONG.c.o.d -o CMakeFiles/cmTC_99d48.dir/UNSIGNED_LONG.c.o -c "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-z6R0cc/UNSIGNED_LONG.c"
+        Linking C executable cmTC_99d48
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_99d48.dir/link.txt --verbose=1
+        /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang --target=aarch64-none-linux-android24 --sysroot=/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_99d48.dir/UNSIGNED_LONG.c.o -o cmTC_99d48  -latomic -lm
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "CMakeLists.txt:458 (check_c_source_compiles)"
+    checks:
+      - "Performing Test HAVE_BUILTIN_CTZL"
+    directories:
+      source: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-icnNTQ"
+      binary: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-icnNTQ"
+    cmakeVariables:
+      ANDROID_ABI: "arm64-v8a"
+      ANDROID_ARM_MODE: "thumb"
+      ANDROID_PIE: "TRUE"
+      ANDROID_PLATFORM: "android-24"
+      ANDROID_STL: "c++_static"
+      ANDROID_TOOLCHAIN: "clang"
+      CMAKE_CXX_COMPILER_TARGET: "aarch64-none-linux-android24"
+      CMAKE_C_COMPILER_TARGET: "aarch64-none-linux-android24"
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security "
+      CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
+      CMAKE_EXE_LINKER_FLAGS: "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
+      CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
+      CMAKE_SYSROOT: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot"
+    buildResult:
+      variable: "HAVE_BUILTIN_CTZL"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-icnNTQ'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_51b69/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_51b69.dir/build.make CMakeFiles/cmTC_51b69.dir/build
+        Building C object CMakeFiles/cmTC_51b69.dir/src.c.o
+        /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang --target=aarch64-none-linux-android24 --sysroot=/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DHAVE_BUILTIN_CTZL  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fPIE -MD -MT CMakeFiles/cmTC_51b69.dir/src.c.o -MF CMakeFiles/cmTC_51b69.dir/src.c.o.d -o CMakeFiles/cmTC_51b69.dir/src.c.o -c "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-icnNTQ/src.c"
+        Linking C executable cmTC_51b69
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_51b69.dir/link.txt --verbose=1
+        /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang --target=aarch64-none-linux-android24 --sysroot=/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_51b69.dir/src.c.o -o cmTC_51b69  -latomic -lm
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "CMakeLists.txt:493 (check_c_source_compiles)"
+    checks:
+      - "Performing Test HIDDEN_WORKS"
+    directories:
+      source: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-iBlT7i"
+      binary: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-iBlT7i"
+    cmakeVariables:
+      ANDROID_ABI: "arm64-v8a"
+      ANDROID_ARM_MODE: "thumb"
+      ANDROID_PIE: "TRUE"
+      ANDROID_PLATFORM: "android-24"
+      ANDROID_STL: "c++_static"
+      ANDROID_TOOLCHAIN: "clang"
+      CMAKE_CXX_COMPILER_TARGET: "aarch64-none-linux-android24"
+      CMAKE_C_COMPILER_TARGET: "aarch64-none-linux-android24"
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security "
+      CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
+      CMAKE_EXE_LINKER_FLAGS: "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
+      CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
+      CMAKE_SYSROOT: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot"
+    buildResult:
+      variable: "HIDDEN_WORKS"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-iBlT7i'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_eb091/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_eb091.dir/build.make CMakeFiles/cmTC_eb091.dir/build
+        Building C object CMakeFiles/cmTC_eb091.dir/src.c.o
+        /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang --target=aarch64-none-linux-android24 --sysroot=/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DHIDDEN_WORKS  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fPIE -MD -MT CMakeFiles/cmTC_eb091.dir/src.c.o -MF CMakeFiles/cmTC_eb091.dir/src.c.o.d -o CMakeFiles/cmTC_eb091.dir/src.c.o -c "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-iBlT7i/src.c"
+        Linking C executable cmTC_eb091
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_eb091.dir/link.txt --verbose=1
+        /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang --target=aarch64-none-linux-android24 --sysroot=/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_eb091.dir/src.c.o -o cmTC_eb091  -latomic -lm
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "CMakeLists.txt:517 (check_c_source_compiles)"
+    checks:
+      - "Performing Test INLINE_WORKS"
+    directories:
+      source: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-qastax"
+      binary: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-qastax"
+    cmakeVariables:
+      ANDROID_ABI: "arm64-v8a"
+      ANDROID_ARM_MODE: "thumb"
+      ANDROID_PIE: "TRUE"
+      ANDROID_PLATFORM: "android-24"
+      ANDROID_STL: "c++_static"
+      ANDROID_TOOLCHAIN: "clang"
+      CMAKE_CXX_COMPILER_TARGET: "aarch64-none-linux-android24"
+      CMAKE_C_COMPILER_TARGET: "aarch64-none-linux-android24"
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security "
+      CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
+      CMAKE_EXE_LINKER_FLAGS: "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
+      CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
+      CMAKE_SYSROOT: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot"
+    buildResult:
+      variable: "INLINE_WORKS"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-qastax'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_9d3d2/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_9d3d2.dir/build.make CMakeFiles/cmTC_9d3d2.dir/build
+        Building C object CMakeFiles/cmTC_9d3d2.dir/src.c.o
+        /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang --target=aarch64-none-linux-android24 --sysroot=/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DINLINE_WORKS  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fPIE -MD -MT CMakeFiles/cmTC_9d3d2.dir/src.c.o -MF CMakeFiles/cmTC_9d3d2.dir/src.c.o.d -o CMakeFiles/cmTC_9d3d2.dir/src.c.o -c "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-qastax/src.c"
+        Linking C executable cmTC_9d3d2
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_9d3d2.dir/link.txt --verbose=1
+        /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang --target=aarch64-none-linux-android24 --sysroot=/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_9d3d2.dir/src.c.o -o cmTC_9d3d2  -latomic -lm
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "CMakeLists.txt:534 (check_c_source_compiles)"
+    checks:
+      - "Performing Test HAVE_THREAD_LOCAL"
+    directories:
+      source: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-fldcJp"
+      binary: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-fldcJp"
+    cmakeVariables:
+      ANDROID_ABI: "arm64-v8a"
+      ANDROID_ARM_MODE: "thumb"
+      ANDROID_PIE: "TRUE"
+      ANDROID_PLATFORM: "android-24"
+      ANDROID_STL: "c++_static"
+      ANDROID_TOOLCHAIN: "clang"
+      CMAKE_CXX_COMPILER_TARGET: "aarch64-none-linux-android24"
+      CMAKE_C_COMPILER_TARGET: "aarch64-none-linux-android24"
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security "
+      CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
+      CMAKE_EXE_LINKER_FLAGS: "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
+      CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
+      CMAKE_SYSROOT: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot"
+    buildResult:
+      variable: "HAVE_THREAD_LOCAL"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-fldcJp'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_3846e/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_3846e.dir/build.make CMakeFiles/cmTC_3846e.dir/build
+        Building C object CMakeFiles/cmTC_3846e.dir/src.c.o
+        /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang --target=aarch64-none-linux-android24 --sysroot=/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DHAVE_THREAD_LOCAL  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fPIE -MD -MT CMakeFiles/cmTC_3846e.dir/src.c.o -MF CMakeFiles/cmTC_3846e.dir/src.c.o.d -o CMakeFiles/cmTC_3846e.dir/src.c.o -c "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-fldcJp/src.c"
+        Linking C executable cmTC_3846e
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3846e.dir/link.txt --verbose=1
+        /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang --target=aarch64-none-linux-android24 --sysroot=/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_3846e.dir/src.c.o -o cmTC_3846e  -latomic -lm
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "CMakeLists.txt:547 (check_c_source_compiles)"
+    checks:
+      - "Performing Test HAVE_VERSION_SCRIPT"
+    directories:
+      source: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-6T6u7f"
+      binary: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-6T6u7f"
+    cmakeVariables:
+      ANDROID_ABI: "arm64-v8a"
+      ANDROID_ARM_MODE: "thumb"
+      ANDROID_PIE: "TRUE"
+      ANDROID_PLATFORM: "android-24"
+      ANDROID_STL: "c++_static"
+      ANDROID_TOOLCHAIN: "clang"
+      CMAKE_CXX_COMPILER_TARGET: "aarch64-none-linux-android24"
+      CMAKE_C_COMPILER_TARGET: "aarch64-none-linux-android24"
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security "
+      CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
+      CMAKE_EXE_LINKER_FLAGS: "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
+      CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
+      CMAKE_SYSROOT: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot"
+    buildResult:
+      variable: "HAVE_VERSION_SCRIPT"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-6T6u7f'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_798a9/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_798a9.dir/build.make CMakeFiles/cmTC_798a9.dir/build
+        Building C object CMakeFiles/cmTC_798a9.dir/src.c.o
+        /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang --target=aarch64-none-linux-android24 --sysroot=/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DHAVE_VERSION_SCRIPT  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -Wl,--version-script,/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/conftest.map -fPIE -MD -MT CMakeFiles/cmTC_798a9.dir/src.c.o -MF CMakeFiles/cmTC_798a9.dir/src.c.o.d -o CMakeFiles/cmTC_798a9.dir/src.c.o -c "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-6T6u7f/src.c"
+        clang: error: no such file or directory: 'Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/conftest.map'
+        clang: warning: -Wl,--version-script,/Users/leihuanhuan/AndroidStudio: 'linker' input unused [-Wunused-command-line-argument]
+        make[1]: *** [CMakeFiles/cmTC_798a9.dir/src.c.o] Error 1
+        make: *** [cmTC_798a9/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "simd/CMakeLists.txt:270 (check_c_source_compiles)"
+    checks:
+      - "Performing Test HAVE_VLD1_S16_X3"
+    directories:
+      source: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-cpcT2A"
+      binary: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-cpcT2A"
+    cmakeVariables:
+      ANDROID_ABI: "arm64-v8a"
+      ANDROID_ARM_MODE: "thumb"
+      ANDROID_PIE: "TRUE"
+      ANDROID_PLATFORM: "android-24"
+      ANDROID_STL: "c++_static"
+      ANDROID_TOOLCHAIN: "clang"
+      CMAKE_CXX_COMPILER_TARGET: "aarch64-none-linux-android24"
+      CMAKE_C_COMPILER_TARGET: "aarch64-none-linux-android24"
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security "
+      CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
+      CMAKE_EXE_LINKER_FLAGS: "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
+      CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
+      CMAKE_SYSROOT: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot"
+    buildResult:
+      variable: "HAVE_VLD1_S16_X3"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-cpcT2A'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_82253/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_82253.dir/build.make CMakeFiles/cmTC_82253.dir/build
+        Building C object CMakeFiles/cmTC_82253.dir/src.c.o
+        /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang --target=aarch64-none-linux-android24 --sysroot=/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DHAVE_VLD1_S16_X3  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fPIE -MD -MT CMakeFiles/cmTC_82253.dir/src.c.o -MF CMakeFiles/cmTC_82253.dir/src.c.o.d -o CMakeFiles/cmTC_82253.dir/src.c.o -c "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-cpcT2A/src.c"
+        Linking C executable cmTC_82253
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_82253.dir/link.txt --verbose=1
+        /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang --target=aarch64-none-linux-android24 --sysroot=/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_82253.dir/src.c.o -o cmTC_82253  -latomic -lm
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "simd/CMakeLists.txt:282 (check_c_source_compiles)"
+    checks:
+      - "Performing Test HAVE_VLD1_U16_X2"
+    directories:
+      source: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-PLa0lg"
+      binary: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-PLa0lg"
+    cmakeVariables:
+      ANDROID_ABI: "arm64-v8a"
+      ANDROID_ARM_MODE: "thumb"
+      ANDROID_PIE: "TRUE"
+      ANDROID_PLATFORM: "android-24"
+      ANDROID_STL: "c++_static"
+      ANDROID_TOOLCHAIN: "clang"
+      CMAKE_CXX_COMPILER_TARGET: "aarch64-none-linux-android24"
+      CMAKE_C_COMPILER_TARGET: "aarch64-none-linux-android24"
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security "
+      CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
+      CMAKE_EXE_LINKER_FLAGS: "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
+      CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
+      CMAKE_SYSROOT: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot"
+    buildResult:
+      variable: "HAVE_VLD1_U16_X2"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-PLa0lg'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_4a7a0/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_4a7a0.dir/build.make CMakeFiles/cmTC_4a7a0.dir/build
+        Building C object CMakeFiles/cmTC_4a7a0.dir/src.c.o
+        /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang --target=aarch64-none-linux-android24 --sysroot=/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DHAVE_VLD1_U16_X2  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fPIE -MD -MT CMakeFiles/cmTC_4a7a0.dir/src.c.o -MF CMakeFiles/cmTC_4a7a0.dir/src.c.o.d -o CMakeFiles/cmTC_4a7a0.dir/src.c.o -c "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-PLa0lg/src.c"
+        Linking C executable cmTC_4a7a0
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4a7a0.dir/link.txt --verbose=1
+        /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang --target=aarch64-none-linux-android24 --sysroot=/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_4a7a0.dir/src.c.o -o cmTC_4a7a0  -latomic -lm
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/homebrew/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/opt/homebrew/share/cmake/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "simd/CMakeLists.txt:293 (check_c_source_compiles)"
+    checks:
+      - "Performing Test HAVE_VLD1Q_U8_X4"
+    directories:
+      source: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-i6xWvq"
+      binary: "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-i6xWvq"
+    cmakeVariables:
+      ANDROID_ABI: "arm64-v8a"
+      ANDROID_ARM_MODE: "thumb"
+      ANDROID_PIE: "TRUE"
+      ANDROID_PLATFORM: "android-24"
+      ANDROID_STL: "c++_static"
+      ANDROID_TOOLCHAIN: "clang"
+      CMAKE_CXX_COMPILER_TARGET: "aarch64-none-linux-android24"
+      CMAKE_C_COMPILER_TARGET: "aarch64-none-linux-android24"
+      CMAKE_C_FLAGS: "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security "
+      CMAKE_C_FLAGS_DEBUG: "-fno-limit-debug-info "
+      CMAKE_EXE_LINKER_FLAGS: "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  "
+      CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
+      CMAKE_SYSROOT: "/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot"
+    buildResult:
+      variable: "HAVE_VLD1Q_U8_X4"
+      cached: true
+      stdout: |
+        Change Dir: '/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-i6xWvq'
+        
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_dd0bb/fast
+        /Applications/Xcode.app/Contents/Developer/usr/bin/make  -f CMakeFiles/cmTC_dd0bb.dir/build.make CMakeFiles/cmTC_dd0bb.dir/build
+        Building C object CMakeFiles/cmTC_dd0bb.dir/src.c.o
+        /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang --target=aarch64-none-linux-android24 --sysroot=/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DHAVE_VLD1Q_U8_X4  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fPIE -MD -MT CMakeFiles/cmTC_dd0bb.dir/src.c.o -MF CMakeFiles/cmTC_dd0bb.dir/src.c.o.d -o CMakeFiles/cmTC_dd0bb.dir/src.c.o -c "/Users/leihuanhuan/AndroidStudio Projects/ImageNVideoProcessingApp/app/.third_party/libjpeg-turbo-build/arm64-v8a/CMakeFiles/CMakeScratch/TryCompile-i6xWvq/src.c"
+        Linking C executable cmTC_dd0bb
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_dd0bb.dir/link.txt --verbose=1
+        /Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang --target=aarch64-none-linux-android24 --sysroot=/Users/leihuanhuan/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_dd0bb.dir/src.c.o -o cmTC_dd0bb  -latomic -lm
+        
+      exitCode: 0
+...

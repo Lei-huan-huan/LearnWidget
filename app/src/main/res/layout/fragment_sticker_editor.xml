@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/surface_variant"
+    tools:context=".ui.sticker.StickerEditorFragment">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@color/surface_default"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:navigationIcon="?attr/homeAsUpIndicator"
+        app:title="">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonSave"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:text="@string/sticker_editor_save"
+            android:textColor="@color/brand_primary" />
+    </com.google.android.material.appbar.MaterialToolbar>
+
+    <FrameLayout
+        android:id="@+id/layoutCanvas"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="@dimen/spacing_lg"
+        android:background="@color/white"
+        app:layout_constraintBottom_toTopOf="@id/layoutBottomTools"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar">
+
+        <com.lhh.imagenvideoprocessingapp.ui.sticker.StickerGlSurfaceView
+            android:id="@+id/stickerGlView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <com.lhh.imagenvideoprocessingapp.ui.sticker.StickerHandleOverlayView
+            android:id="@+id/handleOverlay"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clickable="false"
+            android:focusable="false" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:id="@+id/layoutBottomTools"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@color/brand_primary"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <HorizontalScrollView
+            android:id="@+id/toolbarBottom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fillViewport="true"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="@dimen/spacing_sm"
+                android:paddingVertical="@dimen/spacing_md">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/buttonRemoveBg"
+                    style="@style/Widget.StickerEditor.ToolButton"
+                    android:text="@string/sticker_tool_remove_bg"
+                    app:icon="@drawable/ic_sticker_remove_bg" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/buttonBorder"
+                    style="@style/Widget.StickerEditor.ToolButton"
+                    android:text="@string/sticker_tool_border"
+                    app:icon="@drawable/ic_sticker_border" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/buttonFlipH"
+                    style="@style/Widget.StickerEditor.ToolButton"
+                    android:text="@string/sticker_tool_flip_h"
+                    app:icon="@drawable/ic_sticker_flip_h" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/buttonFlipV"
+                    style="@style/Widget.StickerEditor.ToolButton"
+                    android:text="@string/sticker_tool_flip_v"
+                    app:icon="@drawable/ic_sticker_flip_v" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/buttonRotate90"
+                    style="@style/Widget.StickerEditor.ToolButton"
+                    android:text="@string/sticker_tool_rotate"
+                    app:icon="@drawable/ic_sticker_rotate" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/buttonCrop"
+                    style="@style/Widget.StickerEditor.ToolButton"
+                    android:text="@string/sticker_tool_crop"
+                    app:icon="@drawable/ic_sticker_crop" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/buttonFilter"
+                    style="@style/Widget.StickerEditor.ToolButton"
+                    android:text="@string/sticker_tool_filter"
+                    app:icon="@drawable/ic_sticker_filter" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/buttonDelete"
+                    style="@style/Widget.StickerEditor.ToolButton"
+                    android:text="@string/sticker_tool_delete"
+                    app:icon="@drawable/ic_sticker_delete" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/buttonAddSticker"
+                    style="@style/Widget.StickerEditor.ToolButton"
+                    android:text="@string/sticker_tool_add"
+                    app:icon="@drawable/ic_sticker_add" />
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <ImageView
+            android:id="@+id/imageToolbarHint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:contentDescription="@null"
+            android:paddingBottom="@dimen/spacing_xs"
+            android:scaleType="center"
+            android:src="@drawable/ic_toolbar_chevron"
+            app:tint="@color/white" />
+    </LinearLayout>
+
+    <ProgressBar
+        android:id="@+id/progressLoading"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/layoutCanvas"
+        app:layout_constraintEnd_toEndOf="@id/layoutCanvas"
+        app:layout_constraintStart_toStartOf="@id/layoutCanvas"
+        app:layout_constraintTop_toTopOf="@id/layoutCanvas" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

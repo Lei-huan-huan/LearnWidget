@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/collage_nav_graph"
+    app:startDestination="@id/collageFragment">
+
+    <fragment
+        android:id="@+id/collageFragment"
+        android:name="com.lhh.imagenvideoprocessingapp.ui.collage.CollageFragment"
+        android:label="@string/nav_collage">
+        <action
+            android:id="@+id/action_collage_to_exportSuccess"
+            app:destination="@id/exportSuccessFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/exportSuccessFragment"
+        android:name="com.lhh.imagenvideoprocessingapp.ui.export.ExportSuccessFragment"
+        android:label="@string/export_success_title">
+        <argument
+            android:name="exportUri"
+            app:argType="string" />
+    </fragment>
+
+</navigation>

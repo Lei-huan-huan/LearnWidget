@@ -1,0 +1,105 @@
+package com.lhh.imagenvideoprocessingapp.data.repository
+
+import android.content.Context
+import android.graphics.Bitmap
+import android.graphics.BitmapFactory
+import android.net.Uri
+import com.lhh.imagenvideoprocessingapp.native.NativeDecodedImage
+import com.lhh.imagenvideoprocessingapp.native.NativeImageEngine
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import java.io.File
+import java.util.UUID
+
+class ImageRepository(private val context: Context) {
+
+    suspend fun decodePreview(uri: Uri, maxSize: Int = 1080): Bitmap? = withContext(Dispatchers.IO) {
+        when (uri.scheme) {
+            "file" -> uri.path?.let { decodeFile(it, maxSize) }
+            else -> decodeFromContentUri(uri, maxSize)
+        }
+    }
+
+    private fun decodeFromContentUri(uri: Uri, maxSize: Int): Bitmap? {
+        val bytes = context.contentResolver.openInputStream(uri)?.use { it.readBytes() }
+            ?: return null
+        if (bytes.isEmpty()) return null
+
+        if (isJpeg(bytes)) {
+            val tempFile = File(context.cacheDir, "decode_${UUID.randomUUID()}.jpg")
+            return try {
+                tempFile.writeBytes(bytes)
+                decodeFile(tempFile.absolutePath, maxSize)
+            } finally {
+                tempFile.delete()
+            }
+        }
+        return decodeBytes(bytes, maxSize)
+    }
+
+    private fun decodeFile(path: String, maxSize: Int): Bitmap? {
+        if (path.endsWith(".jpg", ignoreCase = true) ||
+            path.endsWith(".jpeg", ignoreCase = true)
+        ) {
+            NativeImageEngine.decodeJpegFile(path, maxSize, maxSize)?.toBitmap()?.let { return it }
+        }
+        return decodeWithBitmapFactory(path, maxSize)
+    }
+
+    private fun decodeBytes(bytes: ByteArray, maxSize: Int): Bitmap? {
+        val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
+        BitmapFactory.decodeByteArray(bytes, 0, bytes.size, bounds)
+        if (bounds.outWidth <= 0 || bounds.outHeight <= 0) return null
+
+        val sampleSize = calculateInSampleSize(bounds.outWidth, bounds.outHeight, maxSize)
+        val options = BitmapFactory.Options().apply {
+            inSampleSize = sampleSize
+            inPreferredConfig = Bitmap.Config.ARGB_8888
+        }
+        return BitmapFactory.decodeByteArray(bytes, 0, bytes.size, options)
+    }
+
+    private fun isJpeg(bytes: ByteArray): Boolean {
+        return bytes.size >= 2 &&
+            bytes[0] == 0xFF.toByte() &&
+            bytes[1] == 0xD8.toByte()
+    }
+
+    private fun NativeDecodedImage.toBitmap(): Bitmap {
+        val pixels = IntArray(width * height)
+        var src = 0
+        for (i in pixels.indices) {
+            val r = rgba[src++].toInt() and 0xFF
+            val g = rgba[src++].toInt() and 0xFF
+            val b = rgba[src++].toInt() and 0xFF
+            val a = rgba[src++].toInt() and 0xFF
+            pixels[i] = (a shl 24) or (r shl 16) or (g shl 8) or b
+        }
+        return Bitmap.createBitmap(pixels, width, height, Bitmap.Config.ARGB_8888)
+    }
+
+    private fun decodeWithBitmapFactory(path: String, maxSize: Int): Bitmap? {
+        val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
+        BitmapFactory.decodeFile(path, bounds)
+        if (bounds.outWidth <= 0 || bounds.outHeight <= 0) return null
+
+        val sampleSize = calculateInSampleSize(bounds.outWidth, bounds.outHeight, maxSize)
+        val options = BitmapFactory.Options().apply {
+            inSampleSize = sampleSize
+            inPreferredConfig = Bitmap.Config.ARGB_8888
+        }
+        return BitmapFactory.decodeFile(path, options)
+    }
+
+    private fun calculateInSampleSize(width: Int, height: Int, maxSize: Int): Int {
+        var inSampleSize = 1
+        if (width > maxSize || height > maxSize) {
+            var halfWidth = width / 2
+            var halfHeight = height / 2
+            while (halfWidth / inSampleSize >= maxSize && halfHeight / inSampleSize >= maxSize) {
+                inSampleSize *= 2
+            }
+        }
+        return inSampleSize
+    }
+}
