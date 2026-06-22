@@ -5,17 +5,13 @@
 
 #include "codec/jpeg_decoder.hpp"
 
-extern "C" {
+namespace {
 
-JNIEXPORT jstring JNICALL
-Java_com_lhh_imagenvideoprocessingapp_native_NativeImageEngine_nativeGetVersion(
-    JNIEnv* env,
-    jclass /* clazz */) {
+jstring nativeGetVersion(JNIEnv* env, jclass /* clazz */) {
     return env->NewStringUTF(codec::engineVersion());
 }
 
-JNIEXPORT jobject JNICALL
-Java_com_lhh_imagenvideoprocessingapp_native_NativeImageEngine_nativeDecodeJpegFile(
+jobject nativeDecodeJpegFile(
     JNIEnv* env,
     jclass /* clazz */,
     jstring path,
@@ -70,4 +66,37 @@ Java_com_lhh_imagenvideoprocessingapp_native_NativeImageEngine_nativeDecodeJpegF
         decoded.height);
 }
 
-}  // extern "C"
+static const JNINativeMethod kNativeImageEngineMethods[] = {
+    {
+        "nativeGetVersion",
+        "()Ljava/lang/String;",
+        reinterpret_cast<void*>(nativeGetVersion),
+    },
+    {
+        "nativeDecodeJpegFile",
+        "(Ljava/lang/String;II)Lcom/lhh/imagenvideoprocessingapp/native/NativeDecodedImage;",
+        reinterpret_cast<void*>(nativeDecodeJpegFile),
+    },
+};
+
+}  // namespace
+
+extern "C" JNIEXPORT jint JNICALL JNI_OnLoad(JavaVM* vm, void* /* reserved */) {
+    JNIEnv* env = nullptr;
+    if (vm->GetEnv(reinterpret_cast<void**>(&env), JNI_VERSION_1_6) != JNI_OK) {
+        return JNI_ERR;
+    }
+
+    jclass clazz = env->FindClass("com/lhh/imagenvideoprocessingapp/native/NativeImageEngine");
+    if (clazz == nullptr) {
+        return JNI_ERR;
+    }
+
+    const int methodCount = static_cast<int>(
+        sizeof(kNativeImageEngineMethods) / sizeof(kNativeImageEngineMethods[0]));
+    if (env->RegisterNatives(clazz, kNativeImageEngineMethods, methodCount) < 0) {
+        return JNI_ERR;
+    }
+
+    return JNI_VERSION_1_6;
+}

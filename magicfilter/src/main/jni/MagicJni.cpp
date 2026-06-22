@@ -4,60 +4,102 @@
 #include "bitmap/BitmapOperation.h"
 #include "beautify/MagicBeautify.h"
 
-#define  LOG_TAG    "MagicJni"
-#define  LOGD(...)  __android_log_print(ANDROID_LOG_DEBUG,LOG_TAG,__VA_ARGS__)
-#define  LOGE(...)  __android_log_print(ANDROID_LOG_ERROR,LOG_TAG,__VA_ARGS__)
+#define LOG_TAG "MagicJni"
+#define LOGD(...) __android_log_print(ANDROID_LOG_DEBUG, LOG_TAG, __VA_ARGS__)
+#define LOGE(...) __android_log_print(ANDROID_LOG_ERROR, LOG_TAG, __VA_ARGS__)
 
-#ifdef __cplusplus
-extern "C" {
-#endif
+namespace {
 
-JNIEXPORT void JNICALL
-Java_com_seu_magicfilter_beautify_MagicJni_jniInitMagicBeautify(JNIEnv *env, jobject instance,
-                                                                jobject handler) {
-    JniBitmap* jniBitmap = (JniBitmap*) env->GetDirectBufferAddress(handler);
-    if (jniBitmap->_storedBitmapPixels == NULL){
+void jniInitMagicBeautify(JNIEnv* env, jclass /* clazz */, jobject handler) {
+    JniBitmap* jniBitmap = reinterpret_cast<JniBitmap*>(env->GetDirectBufferAddress(handler));
+    if (jniBitmap == nullptr || jniBitmap->_storedBitmapPixels == NULL) {
         LOGE("no bitmap data was stored. returning null...");
         return;
     }
     MagicBeautify::getInstance()->initMagicBeautify(jniBitmap);
 }
 
-JNIEXPORT void JNICALL
-Java_com_seu_magicfilter_beautify_MagicJni_jniStartWhiteSkin(JNIEnv *env, jobject instance,
-                                                             jfloat whiteLevel){
+void jniStartWhiteSkin(JNIEnv* /* env */, jclass /* clazz */, jfloat whiteLevel) {
     MagicBeautify::getInstance()->startWhiteSkin(whiteLevel);
 }
 
-JNIEXPORT void JNICALL
-Java_com_seu_magicfilter_beautify_MagicJni_jniStartSkinSmooth(JNIEnv *env, jobject instance,
-                                                              jobject obj, jfloat DenoiseLevel){
-    float sigema = 10 + DenoiseLevel * DenoiseLevel * 5;
-    MagicBeautify::getInstance()->startSkinSmooth(sigema);
+void jniStartSkinSmooth(JNIEnv* /* env */, jclass /* clazz */, jfloat denoiseLevel) {
+    const float sigma = 10 + denoiseLevel * denoiseLevel * 5;
+    MagicBeautify::getInstance()->startSkinSmooth(sigma);
 }
 
-JNIEXPORT void JNICALL
-Java_com_seu_magicfilter_beautify_MagicJni_jniUnInitMagicBeautify(JNIEnv *env, jobject instance){
+void jniUnInitMagicBeautify(JNIEnv* /* env */, jclass /* clazz */) {
     MagicBeautify::getInstance()->unInitMagicBeautify();
 }
 
-JNIEXPORT jobject JNICALL
-Java_com_seu_magicfilter_beautify_MagicJni_jniStoreBitmapData(JNIEnv *env, jobject instance,
-                                                              jobject bitmap){
-    return BitmapOperation::jniStoreBitmapData(env, instance, bitmap);
+jobject jniStoreBitmapData(JNIEnv* env, jclass clazz, jobject bitmap) {
+    return BitmapOperation::jniStoreBitmapData(env, clazz, bitmap);
 }
 
-JNIEXPORT void JNICALL
-Java_com_seu_magicfilter_beautify_MagicJni_jniFreeBitmapData(JNIEnv *env, jobject instance,
-                                                             jobject handle){
-    BitmapOperation::jniFreeBitmapData(env, instance, handle);
+void jniFreeBitmapData(JNIEnv* env, jclass clazz, jobject handle) {
+    BitmapOperation::jniFreeBitmapData(env, clazz, handle);
 }
 
-JNIEXPORT jobject JNICALL
-Java_com_seu_magicfilter_beautify_MagicJni_jniGetBitmapFromStoredBitmapData(JNIEnv *env, jobject instance,
-                                                                            jobject handle){
-    return BitmapOperation::jniGetBitmapFromStoredBitmapData(env, instance, handle);
+jobject jniGetBitmapFromStoredBitmapData(JNIEnv* env, jclass clazz, jobject handle) {
+    return BitmapOperation::jniGetBitmapFromStoredBitmapData(env, clazz, handle);
 }
-#ifdef __cplusplus
+
+static const JNINativeMethod kMagicJniMethods[] = {
+    {
+        "jniInitMagicBeautify",
+        "(Ljava/nio/ByteBuffer;)V",
+        reinterpret_cast<void*>(jniInitMagicBeautify),
+    },
+    {
+        "jniStartWhiteSkin",
+        "(F)V",
+        reinterpret_cast<void*>(jniStartWhiteSkin),
+    },
+    {
+        "jniStartSkinSmooth",
+        "(F)V",
+        reinterpret_cast<void*>(jniStartSkinSmooth),
+    },
+    {
+        "jniUnInitMagicBeautify",
+        "()V",
+        reinterpret_cast<void*>(jniUnInitMagicBeautify),
+    },
+    {
+        "jniStoreBitmapData",
+        "(Landroid/graphics/Bitmap;)Ljava/nio/ByteBuffer;",
+        reinterpret_cast<void*>(jniStoreBitmapData),
+    },
+    {
+        "jniFreeBitmapData",
+        "(Ljava/nio/ByteBuffer;)V",
+        reinterpret_cast<void*>(jniFreeBitmapData),
+    },
+    {
+        "jniGetBitmapFromStoredBitmapData",
+        "(Ljava/nio/ByteBuffer;)Landroid/graphics/Bitmap;",
+        reinterpret_cast<void*>(jniGetBitmapFromStoredBitmapData),
+    },
+};
+
+}  // namespace
+
+extern "C" JNIEXPORT jint JNICALL JNI_OnLoad(JavaVM* vm, void* /* reserved */) {
+    JNIEnv* env = nullptr;
+    if (vm->GetEnv(reinterpret_cast<void**>(&env), JNI_VERSION_1_6) != JNI_OK) {
+        return JNI_ERR;
+    }
+
+    jclass clazz = env->FindClass("com/seu/magicfilter/beautify/MagicJni");
+    if (clazz == nullptr) {
+        return JNI_ERR;
+    }
+
+    const int methodCount = static_cast<int>(
+        sizeof(kMagicJniMethods) / sizeof(kMagicJniMethods[0]));
+    if (env->RegisterNatives(clazz, kMagicJniMethods, methodCount) < 0) {
+        return JNI_ERR;
+    }
+
+    return JNI_VERSION_1_6;
 }
-#endif
