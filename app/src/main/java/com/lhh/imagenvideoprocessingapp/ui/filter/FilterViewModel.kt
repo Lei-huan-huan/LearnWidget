@@ -22,19 +22,6 @@ import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
-data class FilterUiState(
-    val currentFilter: MagicFilterType = MagicFilterType.NONE,
-    val previewBitmap: Bitmap? = null,
-    val hasImage: Boolean = false,
-    val isLoading: Boolean = false,
-    val isExporting: Boolean = false,
-)
-
-sealed class FilterEvent {
-    data class ShowMessage(val message: String) : FilterEvent()
-    data class ExportSuccess(val message: String) : FilterEvent()
-}
-
 class FilterViewModel(application: Application) : AndroidViewModel(application) {
 
     private val imageRepository = ImageRepository(application)
@@ -96,6 +83,10 @@ class FilterViewModel(application: Application) : AndroidViewModel(application) 
         }
     }
 
+    /**
+     * 在单线程 [filterDispatcher] 上跑 MagicFilter，避免 GL 上下文竞争。
+     * [applyGeneration] 用于快速切换滤镜时丢弃过期结果。
+     */
     private fun applyFilterInternal(filter: MagicFilterType) {
         val source = sourceBitmap ?: return
         val generation = ++applyGeneration

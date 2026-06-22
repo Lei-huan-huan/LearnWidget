@@ -44,5 +44,17 @@ cmake -S "${SRC_DIR}" -B "${BUILD_DIR}" \
 echo ">> 编译并安装"
 cmake --build "${BUILD_DIR}" --target install -j"$(sysctl -n hw.ncpu 2>/dev/null || nproc)"
 
+echo ">> 精简 prebuilt（仅保留头文件 + libturbojpeg.a）"
+LICENSE_SRC="${INSTALL_DIR}/share/doc/libjpeg-turbo/LICENSE.md"
+if [[ -f "${LICENSE_SRC}" ]]; then
+  cp "${LICENSE_SRC}" "${INSTALL_DIR}/../LICENSE.md"
+fi
+rm -rf \
+  "${INSTALL_DIR}/bin" \
+  "${INSTALL_DIR}/share" \
+  "${INSTALL_DIR}/lib/cmake" \
+  "${INSTALL_DIR}/lib/pkgconfig" \
+  "${INSTALL_DIR}/lib/libjpeg.a"
+
 echo ">> 完成: ${INSTALL_DIR}"
-ls -la "${INSTALL_DIR}/lib" || true
+ls -la "${INSTALL_DIR}/include" "${INSTALL_DIR}/lib" || true

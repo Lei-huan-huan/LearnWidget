@@ -15,7 +15,8 @@ import com.lhh.imagenvideoprocessingapp.domain.model.CollageLayoutTemplate
 import com.lhh.imagenvideoprocessingapp.domain.model.CollageRenderData
 import com.lhh.imagenvideoprocessingapp.domain.usecase.ExportCollageUseCase
 import com.lhh.imagenvideoprocessingapp.ui.canvas.CanvasAspect
-import com.lhh.imagenvideoprocessingapp.ui.filter.FilterSession
+import com.lhh.imagenvideoprocessingapp.core.session.CollageSession
+import com.lhh.imagenvideoprocessingapp.core.session.FilterSession
 import java.io.File
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -98,6 +99,10 @@ class CollageViewModel(application: Application) : AndroidViewModel(application)
         }
     }
 
+    /**
+     * 从当前选中格起顺序填图；超出格子数时停止。
+     * 每格替换时回收旧 Bitmap 并重置平移缩放。
+     */
     fun assignImagesFromSelectedCell(uris: List<Uri>) {
         if (uris.isEmpty()) return
         viewModelScope.launch {
@@ -207,6 +212,10 @@ class CollageViewModel(application: Application) : AndroidViewModel(application)
         }
     }
 
+    /**
+     * 离屏渲染拼图为 JPEG 缓存文件，写入 [FilterSession] 后跳转滤镜页。
+     * 不写入相册，避免用户未确认滤镜就产生成品。
+     */
     fun exportForFilter(gapPx: Float) {
         viewModelScope.launch {
             _uiState.update { it.copy(isExporting = true) }
@@ -275,9 +284,12 @@ class CollageViewModel(application: Application) : AndroidViewModel(application)
     }
 
     private fun exportDimensions(aspect: CanvasAspect): Pair<Int, Int> {
-        val longEdge = if (BuildConfig.DEBUG) 1080 else 2048
-        val scale = longEdge / 1920f
-        return (aspect.logicalWidth * scale).toInt() to (aspect.logicalHeight * scale).toInt()
+        val longEdge = if (BuildConfig.DEBUG) {
+            CanvasAspect.EXPORT_LONG_EDGE
+        } else {
+            CanvasAspect.EXPORT_LONG_EDGE_HD
+        }
+        return aspect.scaledExportSize(longEdge)
     }
 
     fun hasAnyImage(): Boolean = cellBitmaps.any { it != null }

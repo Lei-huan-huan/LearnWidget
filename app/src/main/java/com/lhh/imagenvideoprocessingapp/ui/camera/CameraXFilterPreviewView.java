@@ -271,6 +271,7 @@ public class CameraXFilterPreviewView extends MagicBaseView {
         if (!previewReady || surfaceTexture == null || cameraInputFilter == null) {
             return;
         }
+        // 切换摄像头后等待首帧，期间清黑屏避免显示上一路相机的残留画面。
         if (awaitingCameraFrame) {
             GLES20.glClearColor(0f, 0f, 0f, 1f);
             GLES20.glClear(GLES20.GL_COLOR_BUFFER_BIT);
@@ -279,6 +280,7 @@ public class CameraXFilterPreviewView extends MagicBaseView {
         surfaceTexture.updateTexImage();
         handleRecordingStateMachine();
 
+        // OES 纹理 → 滤镜链 → 屏幕；录像/拍照均采集此管线输出。
         CameraPreviewTransform.build(
                 textureTransform,
                 surfaceTexture,
@@ -310,6 +312,10 @@ public class CameraXFilterPreviewView extends MagicBaseView {
         }
     }
 
+    /**
+     * 录像状态机：OFF → ON（首帧启动编码器）→ RESUMED（EGL 上下文重建后恢复）。
+     * 停止录像时延迟回调，等待编码器刷完尾帧。
+     */
     private void handleRecordingStateMachine() {
         if (recordingEnabled) {
             switch (recordingStatus) {

@@ -1,17 +1,18 @@
-package com.lhh.imagenvideoprocessingapp.testsupport
+package com.lhh.imagenvideoprocessingapp.debug
 
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
 import androidx.core.net.toUri
 import com.lhh.imagenvideoprocessingapp.BuildConfig
+import com.lhh.imagenvideoprocessingapp.core.session.CollageSession
 import com.lhh.imagenvideoprocessingapp.data.local.PrivacyPreferences
 import com.lhh.imagenvideoprocessingapp.ui.collage.CollageActivity
-import com.lhh.imagenvideoprocessingapp.ui.collage.CollageSession
 import java.io.File
 
 /**
  * Debug / Appium 自动化入口：跳过隐私弹窗并直达拼图页。
+ * 仅在 [BuildConfig.DEBUG] 下生效。
  */
 object TestLaunchHelper {
 

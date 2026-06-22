@@ -20,6 +20,9 @@ class ImageRepository(private val context: Context) {
         }
     }
 
+    /**
+     * Content URI 无法直接 mmap：JPEG 落盘走 turbojpeg 缩放解码，其余走内存 BitmapFactory。
+     */
     private fun decodeFromContentUri(uri: Uri, maxSize: Int): Bitmap? {
         val bytes = context.contentResolver.openInputStream(uri)?.use { it.readBytes() }
             ?: return null
@@ -37,6 +40,7 @@ class ImageRepository(private val context: Context) {
         return decodeBytes(bytes, maxSize)
     }
 
+    /** 本地路径：JPEG 优先 native turbojpeg（支持缩放），失败回退 BitmapFactory。 */
     private fun decodeFile(path: String, maxSize: Int): Bitmap? {
         if (path.endsWith(".jpg", ignoreCase = true) ||
             path.endsWith(".jpeg", ignoreCase = true)

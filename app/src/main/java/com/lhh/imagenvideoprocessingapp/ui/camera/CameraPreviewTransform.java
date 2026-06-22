@@ -14,10 +14,15 @@ final class CameraPreviewTransform {
     static void build(float[] out, SurfaceTexture surfaceTexture,
                       int viewWidth, int viewHeight,
                       int displayBufferWidth, int displayBufferHeight) {
+        // 相机传感器 → 纹理坐标系；再叠加 center-crop 以填满 View。
         surfaceTexture.getTransformMatrix(out);
         applyCenterCrop(out, viewWidth, viewHeight, displayBufferWidth, displayBufferHeight);
     }
 
+    /**
+     * 计算 center-crop 缩放比：视图比缓冲更宽时裁上下，更高时裁左右。
+     * 录像编码器与预览共用此比例，保证成片与屏幕一致。
+     */
     static float[] centerCropScales(int viewWidth, int viewHeight,
                                     int displayBufferWidth, int displayBufferHeight) {
         float scaleX = 1f;

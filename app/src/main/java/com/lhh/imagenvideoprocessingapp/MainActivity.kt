@@ -6,7 +6,7 @@ import androidx.appcompat.app.AppCompatActivity
 import com.lhh.imagenvideoprocessingapp.data.local.PrivacyPreferences
 import com.lhh.imagenvideoprocessingapp.databinding.ActivityMainBinding
 import com.lhh.imagenvideoprocessingapp.databinding.ItemFeatureEntryBinding
-import com.lhh.imagenvideoprocessingapp.testsupport.TestLaunchHelper
+import com.lhh.imagenvideoprocessingapp.debug.TestLaunchHelper
 import com.lhh.imagenvideoprocessingapp.ui.navigation.AppNavigator
 import com.lhh.imagenvideoprocessingapp.ui.onboarding.PrivacyDialogFragment
 

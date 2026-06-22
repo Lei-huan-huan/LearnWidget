@@ -29,7 +29,7 @@ import com.lhh.imagenvideoprocessingapp.databinding.ItemCanvasTextColorSwatchBin
 import com.lhh.imagenvideoprocessingapp.domain.model.StickerTransform
 import com.lhh.imagenvideoprocessingapp.domain.usecase.ExportImageFormat
 import com.lhh.imagenvideoprocessingapp.domain.usecase.ExportStickerUseCase
-import com.lhh.imagenvideoprocessingapp.ui.filter.FilterSession
+import com.lhh.imagenvideoprocessingapp.core.session.FilterSession
 import com.lhh.imagenvideoprocessingapp.ui.navigation.AppNavigator
 import com.lhh.imagenvideoprocessingapp.ui.sticker.StickerEditorEvent
 import com.lhh.imagenvideoprocessingapp.ui.sticker.StickerEditorViewModel
@@ -370,8 +370,12 @@ class CanvasEditorActivity : AppCompatActivity() {
 
     private fun exportComposition(forFilter: Boolean) {
         binding.progressLoading.isVisible = true
-        val outW = currentAspect.logicalWidth
-        val outH = currentAspect.logicalHeight
+        val longEdge = if (BuildConfig.DEBUG) {
+            CanvasAspect.EXPORT_LONG_EDGE
+        } else {
+            CanvasAspect.EXPORT_LONG_EDGE_HD
+        }
+        val (outW, outH) = currentAspect.scaledExportSize(longEdge)
         binding.stickerGlView.requestCaptureExact(outW, outH) { bitmap ->
             lifecycleScope.launch {
                 if (forFilter) {

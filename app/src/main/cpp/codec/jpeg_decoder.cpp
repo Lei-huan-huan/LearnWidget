@@ -38,6 +38,7 @@ std::string readFileToString(const std::string& path) {
     return buffer;
 }
 
+// 在 turbojpeg 支持的缩放因子中，选取不超过 max 尺寸且面积最大的组合。
 tjscalingfactor chooseScalingFactor(int srcWidth, int srcHeight, int maxWidth, int maxHeight) {
     int numScalingFactors = 0;
     const tjscalingfactor* scalingFactors = tjGetScalingFactors(&numScalingFactors);

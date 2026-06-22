@@ -6,6 +6,7 @@ import android.net.Uri
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import com.lhh.imagenvideoprocessingapp.R
+import com.lhh.imagenvideoprocessingapp.core.session.StickerSession
 import com.lhh.imagenvideoprocessingapp.data.repository.ImageRepository
 import com.lhh.imagenvideoprocessingapp.domain.model.StickerContentRect
 import com.lhh.imagenvideoprocessingapp.domain.model.StickerFilter
@@ -327,6 +328,10 @@ class StickerEditorViewModel(application: Application) : AndroidViewModel(applic
         }
     }
 
+    /**
+     * 替换选中贴纸位图：裁掉透明边、递增 [StickerItem.textureRevision] 触发 GL 纹理重建。
+     * [updateSource] 为 true 时同步更新 sourceBitmap（去背/滤镜等不可逆操作）。
+     */
     private suspend fun replaceSelectedBitmap(
         newBitmap: Bitmap,
         hasBorder: Boolean,
@@ -396,6 +401,9 @@ class StickerEditorViewModel(application: Application) : AndroidViewModel(applic
         viewModelScope.launch { _events.emit(event) }
     }
 
+    /**
+     * 新建贴纸项：普通图片裁透明边；文字/PNG 保留 alpha 并确保 ARGB_8888。
+     */
     private suspend fun buildStickerItem(
         bitmap: Bitmap,
         transform: StickerTransform,

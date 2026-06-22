@@ -9,7 +9,6 @@ import com.lhh.imagenvideoprocessingapp.domain.model.StickerItem
 import com.lhh.imagenvideoprocessingapp.domain.model.StickerScene
 import com.lhh.imagenvideoprocessingapp.ui.sticker.StickerLayoutEngine
 import java.nio.FloatBuffer
-import java.nio.IntBuffer
 import javax.microedition.khronos.egl.EGLConfig
 import javax.microedition.khronos.opengles.GL10
 
@@ -101,6 +100,7 @@ class StickerGlRenderer(
         drawScene(viewWidth, viewHeight, scene)
     }
 
+    /** 按视图比例导出，长边不超过 [maxLongEdge]。 */
     fun captureBitmap(viewWidth: Int, viewHeight: Int, maxLongEdge: Int, callback: (Bitmap) -> Unit) {
         val vw = viewWidth.coerceAtLeast(1)
         val vh = viewHeight.coerceAtLeast(1)
@@ -114,120 +114,22 @@ class StickerGlRenderer(
             outH = maxEdge
             outW = (maxEdge * vw / vh).coerceAtLeast(1)
         }
-
-        val frameBuffer = IntArray(1)
-        val texture = IntArray(1)
-        val renderBuffer = IntArray(1)
-
-        GLES20.glGenFramebuffers(1, frameBuffer, 0)
-        GLES20.glGenTextures(1, texture, 0)
-        GLES20.glGenRenderbuffers(1, renderBuffer, 0)
-
-        GLES20.glBindTexture(GLES20.GL_TEXTURE_2D, texture[0])
-        GLES20.glTexImage2D(
-            GLES20.GL_TEXTURE_2D, 0, GLES20.GL_RGBA,
-            outW, outH, 0, GLES20.GL_RGBA, GLES20.GL_UNSIGNED_BYTE, null,
+        callback(
+            GlFboCapture.renderToBitmap(outW, outH, viewWidth, viewHeight) { w, h ->
+                drawScene(w, h, scene)
+            },
         )
-        GLES20.glTexParameteri(GLES20.GL_TEXTURE_2D, GLES20.GL_TEXTURE_MIN_FILTER, GLES20.GL_LINEAR)
-        GLES20.glTexParameteri(GLES20.GL_TEXTURE_2D, GLES20.GL_TEXTURE_MAG_FILTER, GLES20.GL_LINEAR)
-
-        GLES20.glBindFramebuffer(GLES20.GL_FRAMEBUFFER, frameBuffer[0])
-        GLES20.glFramebufferTexture2D(
-            GLES20.GL_FRAMEBUFFER, GLES20.GL_COLOR_ATTACHMENT0,
-            GLES20.GL_TEXTURE_2D, texture[0], 0,
-        )
-        GLES20.glBindRenderbuffer(GLES20.GL_RENDERBUFFER, renderBuffer[0])
-        GLES20.glRenderbufferStorage(GLES20.GL_RENDERBUFFER, GLES20.GL_DEPTH_COMPONENT16, outW, outH)
-        GLES20.glFramebufferRenderbuffer(
-            GLES20.GL_FRAMEBUFFER, GLES20.GL_DEPTH_ATTACHMENT,
-            GLES20.GL_RENDERBUFFER, renderBuffer[0],
-        )
-
-        GLES20.glViewport(0, 0, outW, outH)
-        drawScene(outW, outH, scene)
-
-        val buffer = IntArray(outW * outH)
-        val intBuffer = IntBuffer.wrap(buffer)
-        intBuffer.position(0)
-        GLES20.glReadPixels(0, 0, outW, outH, GLES20.GL_RGBA, GLES20.GL_UNSIGNED_BYTE, intBuffer)
-
-        GLES20.glBindFramebuffer(GLES20.GL_FRAMEBUFFER, 0)
-        GLES20.glDeleteFramebuffers(1, frameBuffer, 0)
-        GLES20.glDeleteTextures(1, texture, 0)
-        GLES20.glDeleteRenderbuffers(1, renderBuffer, 0)
-        GLES20.glViewport(0, 0, viewWidth, viewHeight)
-
-        val pixels = IntArray(outW * outH)
-        var offset = 0
-        for (y in 0 until outH) {
-            for (x in 0 until outW) {
-                val color = buffer[(outH - y - 1) * outW + x]
-                pixels[offset++] = color and 0xFF00FF00.toInt() or
-                    (color shl 16 and 0x00FF0000) or
-                    (color shr 16 and 0x000000FF)
-            }
-        }
-        callback(Bitmap.createBitmap(pixels, outW, outH, Bitmap.Config.ARGB_8888))
     }
 
     /** 按固定逻辑尺寸导出（9:16 画布所见即所得）。 */
     fun captureBitmapExact(outWidth: Int, outHeight: Int, callback: (Bitmap) -> Unit) {
         val outW = outWidth.coerceIn(512, 4096)
         val outH = outHeight.coerceIn(512, 4096)
-
-        val frameBuffer = IntArray(1)
-        val texture = IntArray(1)
-        val renderBuffer = IntArray(1)
-
-        GLES20.glGenFramebuffers(1, frameBuffer, 0)
-        GLES20.glGenTextures(1, texture, 0)
-        GLES20.glGenRenderbuffers(1, renderBuffer, 0)
-
-        GLES20.glBindTexture(GLES20.GL_TEXTURE_2D, texture[0])
-        GLES20.glTexImage2D(
-            GLES20.GL_TEXTURE_2D, 0, GLES20.GL_RGBA,
-            outW, outH, 0, GLES20.GL_RGBA, GLES20.GL_UNSIGNED_BYTE, null,
+        callback(
+            GlFboCapture.renderToBitmap(outW, outH, viewWidth, viewHeight) { w, h ->
+                drawScene(w, h, scene)
+            },
         )
-        GLES20.glTexParameteri(GLES20.GL_TEXTURE_2D, GLES20.GL_TEXTURE_MIN_FILTER, GLES20.GL_LINEAR)
-        GLES20.glTexParameteri(GLES20.GL_TEXTURE_2D, GLES20.GL_TEXTURE_MAG_FILTER, GLES20.GL_LINEAR)
-
-        GLES20.glBindFramebuffer(GLES20.GL_FRAMEBUFFER, frameBuffer[0])
-        GLES20.glFramebufferTexture2D(
-            GLES20.GL_FRAMEBUFFER, GLES20.GL_COLOR_ATTACHMENT0,
-            GLES20.GL_TEXTURE_2D, texture[0], 0,
-        )
-        GLES20.glBindRenderbuffer(GLES20.GL_RENDERBUFFER, renderBuffer[0])
-        GLES20.glRenderbufferStorage(GLES20.GL_RENDERBUFFER, GLES20.GL_DEPTH_COMPONENT16, outW, outH)
-        GLES20.glFramebufferRenderbuffer(
-            GLES20.GL_FRAMEBUFFER, GLES20.GL_DEPTH_ATTACHMENT,
-            GLES20.GL_RENDERBUFFER, renderBuffer[0],
-        )
-
-        GLES20.glViewport(0, 0, outW, outH)
-        drawScene(outW, outH, scene)
-
-        val buffer = IntArray(outW * outH)
-        val intBuffer = IntBuffer.wrap(buffer)
-        intBuffer.position(0)
-        GLES20.glReadPixels(0, 0, outW, outH, GLES20.GL_RGBA, GLES20.GL_UNSIGNED_BYTE, intBuffer)
-
-        GLES20.glBindFramebuffer(GLES20.GL_FRAMEBUFFER, 0)
-        GLES20.glDeleteFramebuffers(1, frameBuffer, 0)
-        GLES20.glDeleteTextures(1, texture, 0)
-        GLES20.glDeleteRenderbuffers(1, renderBuffer, 0)
-        GLES20.glViewport(0, 0, viewWidth, viewHeight)
-
-        val pixels = IntArray(outW * outH)
-        var offset = 0
-        for (y in 0 until outH) {
-            for (x in 0 until outW) {
-                val color = buffer[(outH - y - 1) * outW + x]
-                pixels[offset++] = color and 0xFF00FF00.toInt() or
-                    (color shl 16 and 0x00FF0000) or
-                    (color shr 16 and 0x000000FF)
-            }
-        }
-        callback(Bitmap.createBitmap(pixels, outW, outH, Bitmap.Config.ARGB_8888))
     }
 
     private fun drawScene(width: Int, height: Int, drawScene: StickerScene) {
@@ -247,6 +149,7 @@ class StickerGlRenderer(
         }
     }
 
+    /** 单张贴纸：归一化中心 + scale → 像素尺寸，再经 MVP 变换绘制到四边形。 */
     private fun drawSticker(viewW: Float, viewH: Float, sticker: GpuSticker) {
         val (baseWidth, baseHeight) = StickerLayoutEngine.stickerSizePx(
             bitmapWidth = sticker.bitmapWidth,
@@ -288,6 +191,10 @@ class StickerGlRenderer(
         GLES20.glBindTexture(GLES20.GL_TEXTURE_2D, 0)
     }
 
+    /**
+     * 将 [StickerItem] 同步到 GPU 纹理缓存。
+     * 以 [StickerItem.textureRevision] 判断位图是否变更；内容区未变时复用 UV 缓冲。
+     */
     private fun syncTextures(stickers: List<StickerItem>) {
         val activeIds = stickers.map { it.id }.toSet()
         val removeIds = textureCache.keys.filter { it !in activeIds }

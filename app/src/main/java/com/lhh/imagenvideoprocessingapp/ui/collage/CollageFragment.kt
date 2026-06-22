@@ -20,6 +20,7 @@ import androidx.recyclerview.widget.LinearLayoutManager
 import com.google.android.material.chip.Chip
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.lhh.imagenvideoprocessingapp.R
+import com.lhh.imagenvideoprocessingapp.core.session.CollageSession
 import com.lhh.imagenvideoprocessingapp.databinding.FragmentCollageBinding
 import com.lhh.imagenvideoprocessingapp.domain.model.CellTransform
 import com.lhh.imagenvideoprocessingapp.ui.canvas.CanvasAspect

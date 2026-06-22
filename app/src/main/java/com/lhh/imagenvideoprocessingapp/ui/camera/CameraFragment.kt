@@ -28,7 +28,7 @@ import com.google.common.util.concurrent.ListenableFuture
 import com.lhh.imagenvideoprocessingapp.R
 import com.lhh.imagenvideoprocessingapp.data.repository.MediaCaptureRepository
 import com.lhh.imagenvideoprocessingapp.databinding.FragmentCameraBinding
-import com.lhh.imagenvideoprocessingapp.ui.collage.CollageSession
+import com.lhh.imagenvideoprocessingapp.core.session.CollageSession
 import com.lhh.imagenvideoprocessingapp.ui.filter.FilterListAdapter
 import com.lhh.imagenvideoprocessingapp.ui.navigation.AppNavigator
 import com.seu.magicfilter.filter.helper.MagicFilterType
@@ -347,7 +347,10 @@ class CameraFragment : Fragment() {
         }, mainExecutor)
     }
 
-    /** Preview 只创建一次，切换摄像头时由 GL View 为每次 Surface 请求创建新输入 Surface。 */
+    /**
+     * Preview 只创建一次；每次 CameraX 请求 Surface 时由 GL View 新建输入纹理。
+     * 须在 GL 上下文就绪后绑定，否则 Preview 无有效 Surface。
+     */
     private fun ensurePreviewUseCase(
         mainExecutor: java.util.concurrent.Executor,
     ) {
