@@ -58,7 +58,7 @@ class CameraFragment : Fragment() {
     private var preview: Preview? = null
     private var cameraProvider: ProcessCameraProvider? = null
     private var cameraProviderFuture: ListenableFuture<ProcessCameraProvider>? = null
-    private var isFrontCamera = true
+    private var isFrontCamera = false
     private var recordingTimerJob: Job? = null
     private var recordingStartTimeMs: Long = 0L
     private var isGlRecording = false
